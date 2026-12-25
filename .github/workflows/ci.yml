@@ -1,0 +1,39 @@
+# 🧪 SofiaIME のCI検証
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # 📌 変換コアのテスト
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: python -m pip install pytest
+      - name: Test
+        run: python -m pytest tests -q
+
+  # 📌 TSF土台のビルドとテスト
+  tsf:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S tsf -B tsf/build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build tsf/build --config Release
+      - name: Test
+        run: ctest --test-dir tsf/build -C Release --output-on-failure

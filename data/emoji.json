@@ -1,0 +1,4611 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "text": "😀",
+   "category": "顔",
+   "reading": "わらい",
+   "keywords": "にこにこ",
+   "name": "にこにこ"
+  },
+  {
+   "text": "😁",
+   "category": "顔",
+   "reading": "わらい",
+   "keywords": "歯を見せて笑う",
+   "name": "歯を見せて笑う"
+  },
+  {
+   "text": "😂",
+   "category": "顔",
+   "reading": "わらい",
+   "keywords": "泣き笑い",
+   "name": "泣き笑い"
+  },
+  {
+   "text": "🤣",
+   "category": "顔",
+   "reading": "わらい",
+   "keywords": "大笑い",
+   "name": "大笑い"
+  },
+  {
+   "text": "😊",
+   "category": "顔",
+   "reading": "えがお",
+   "keywords": "微笑む",
+   "name": "微笑む"
+  },
+  {
+   "text": "😍",
+   "category": "顔",
+   "reading": "すき",
+   "keywords": "ハート目",
+   "name": "ハート目"
+  },
+  {
+   "text": "🥰",
+   "category": "顔",
+   "reading": "すき",
+   "keywords": "愛情",
+   "name": "愛情"
+  },
+  {
+   "text": "😘",
+   "category": "顔",
+   "reading": "すき",
+   "keywords": "投げキッス",
+   "name": "投げキッス"
+  },
+  {
+   "text": "😎",
+   "category": "顔",
+   "reading": "かっこいい",
+   "keywords": "サングラス",
+   "name": "サングラス"
+  },
+  {
+   "text": "🤔",
+   "category": "顔",
+   "reading": "かんがえる",
+   "keywords": "考える",
+   "name": "考える"
+  },
+  {
+   "text": "😐",
+   "category": "顔",
+   "reading": "ふつう",
+   "keywords": "無表情",
+   "name": "無表情"
+  },
+  {
+   "text": "😑",
+   "category": "顔",
+   "reading": "ふつう",
+   "keywords": "無言",
+   "name": "無言"
+  },
+  {
+   "text": "🙄",
+   "category": "顔",
+   "reading": "あきれる",
+   "keywords": "白目",
+   "name": "白目"
+  },
+  {
+   "text": "😴",
+   "category": "顔",
+   "reading": "ねむい",
+   "keywords": "寝る",
+   "name": "寝る"
+  },
+  {
+   "text": "🥱",
+   "category": "顔",
+   "reading": "ねむい",
+   "keywords": "あくび",
+   "name": "あくび"
+  },
+  {
+   "text": "😷",
+   "category": "顔",
+   "reading": "びょうき",
+   "keywords": "マスク",
+   "name": "マスク"
+  },
+  {
+   "text": "🤒",
+   "category": "顔",
+   "reading": "びょうき",
+   "keywords": "熱",
+   "name": "熱"
+  },
+  {
+   "text": "🥺",
+   "category": "顔",
+   "reading": "おねがい",
+   "keywords": "うるうる",
+   "name": "うるうる"
+  },
+  {
+   "text": "😢",
+   "category": "顔",
+   "reading": "ないてる",
+   "keywords": "泣く",
+   "name": "泣く"
+  },
+  {
+   "text": "😭",
+   "category": "顔",
+   "reading": "ないてる",
+   "keywords": "号泣",
+   "name": "号泣"
+  },
+  {
+   "text": "😱",
+   "category": "顔",
+   "reading": "おどろく",
+   "keywords": "悲鳴",
+   "name": "悲鳴"
+  },
+  {
+   "text": "😳",
+   "category": "顔",
+   "reading": "てれる",
+   "keywords": "赤面",
+   "name": "赤面"
+  },
+  {
+   "text": "🥳",
+   "category": "顔",
+   "reading": "おいわい",
+   "keywords": "パーティー",
+   "name": "パーティー"
+  },
+  {
+   "text": "😇",
+   "category": "顔",
+   "reading": "てんし",
+   "keywords": "天使",
+   "name": "天使"
+  },
+  {
+   "text": "🤩",
+   "category": "顔",
+   "reading": "すごい",
+   "keywords": "星目",
+   "name": "星目"
+  },
+  {
+   "text": "😋",
+   "category": "顔",
+   "reading": "おいしい",
+   "keywords": "舌なめずり",
+   "name": "舌なめずり"
+  },
+  {
+   "text": "🤤",
+   "category": "顔",
+   "reading": "おいしい",
+   "keywords": "よだれ",
+   "name": "よだれ"
+  },
+  {
+   "text": "😌",
+   "category": "顔",
+   "reading": "ほっとする",
+   "keywords": "安心",
+   "name": "安心"
+  },
+  {
+   "text": "😪",
+   "category": "顔",
+   "reading": "ねむい",
+   "keywords": "眠そう",
+   "name": "眠そう"
+  },
+  {
+   "text": "🤗",
+   "category": "顔",
+   "reading": "うれしい",
+   "keywords": "ハグ",
+   "name": "ハグ"
+  },
+  {
+   "text": "🫡",
+   "category": "顔",
+   "reading": "けいれい",
+   "keywords": "敬礼",
+   "name": "敬礼"
+  },
+  {
+   "text": "🤫",
+   "category": "顔",
+   "reading": "ひみつ",
+   "keywords": "内緒",
+   "name": "内緒"
+  },
+  {
+   "text": "🫠",
+   "category": "顔",
+   "reading": "とける",
+   "keywords": "溶ける",
+   "name": "溶ける"
+  },
+  {
+   "text": "🥲",
+   "category": "顔",
+   "reading": "ないてる",
+   "keywords": "涙の笑顔",
+   "name": "涙の笑顔"
+  },
+  {
+   "text": "😅",
+   "category": "顔",
+   "reading": "あせ",
+   "keywords": "冷や汗笑い",
+   "name": "冷や汗笑い"
+  },
+  {
+   "text": "😆",
+   "category": "顔",
+   "reading": "わらい",
+   "keywords": "目を閉じて笑う",
+   "name": "目を閉じて笑う"
+  },
+  {
+   "text": "😉",
+   "category": "顔",
+   "reading": "ウインク",
+   "keywords": "ウインク",
+   "name": "ウインク"
+  },
+  {
+   "text": "🙂",
+   "category": "顔",
+   "reading": "えがお",
+   "keywords": "微笑",
+   "name": "微笑"
+  },
+  {
+   "text": "🙃",
+   "category": "顔",
+   "reading": "さかさま",
+   "keywords": "逆さま顔",
+   "name": "逆さま顔"
+  },
+  {
+   "text": "😏",
+   "category": "顔",
+   "reading": "にやり",
+   "keywords": "にやり",
+   "name": "にやり"
+  },
+  {
+   "text": "😒",
+   "category": "顔",
+   "reading": "ふまん",
+   "keywords": "不満",
+   "name": "不満"
+  },
+  {
+   "text": "😞",
+   "category": "顔",
+   "reading": "がっかり",
+   "keywords": "落胆",
+   "name": "落胆"
+  },
+  {
+   "text": "😔",
+   "category": "顔",
+   "reading": "かなしい",
+   "keywords": "沈む",
+   "name": "沈む"
+  },
+  {
+   "text": "😟",
+   "category": "顔",
+   "reading": "しんぱい",
+   "keywords": "心配",
+   "name": "心配"
+  },
+  {
+   "text": "😕",
+   "category": "顔",
+   "reading": "こまる",
+   "keywords": "困惑",
+   "name": "困惑"
+  },
+  {
+   "text": "🙁",
+   "category": "顔",
+   "reading": "かなしい",
+   "keywords": "少し悲しい",
+   "name": "少し悲しい"
+  },
+  {
+   "text": "☹️",
+   "category": "顔",
+   "reading": "かなしい",
+   "keywords": "悲しい",
+   "name": "悲しい"
+  },
+  {
+   "text": "😣",
+   "category": "顔",
+   "reading": "くるしい",
+   "keywords": "苦しい",
+   "name": "苦しい"
+  },
+  {
+   "text": "😖",
+   "category": "顔",
+   "reading": "くるしい",
+   "keywords": "困り果てる",
+   "name": "困り果てる"
+  },
+  {
+   "text": "😫",
+   "category": "顔",
+   "reading": "つかれた",
+   "keywords": "疲れた",
+   "name": "疲れた"
+  },
+  {
+   "text": "😩",
+   "category": "顔",
+   "reading": "つかれた",
+   "keywords": "うんざり",
+   "name": "うんざり"
+  },
+  {
+   "text": "🥺",
+   "category": "顔",
+   "reading": "おねがい",
+   "keywords": "懇願",
+   "name": "懇願"
+  },
+  {
+   "text": "😤",
+   "category": "顔",
+   "reading": "いかり",
+   "keywords": "鼻息",
+   "name": "鼻息"
+  },
+  {
+   "text": "😡",
+   "category": "顔",
+   "reading": "おこる",
+   "keywords": "怒り",
+   "name": "怒り"
+  },
+  {
+   "text": "😠",
+   "category": "顔",
+   "reading": "おこる",
+   "keywords": "怒る",
+   "name": "怒る"
+  },
+  {
+   "text": "🤬",
+   "category": "顔",
+   "reading": "おこる",
+   "keywords": "暴言",
+   "name": "暴言"
+  },
+  {
+   "text": "😈",
+   "category": "顔",
+   "reading": "あくま",
+   "keywords": "悪魔",
+   "name": "悪魔"
+  },
+  {
+   "text": "💀",
+   "category": "顔",
+   "reading": "どくろ",
+   "keywords": "どくろ",
+   "name": "どくろ"
+  },
+  {
+   "text": "💩",
+   "category": "顔",
+   "reading": "うんち",
+   "keywords": "うんち",
+   "name": "うんち"
+  },
+  {
+   "text": "🤡",
+   "category": "顔",
+   "reading": "ピエロ",
+   "keywords": "ピエロ",
+   "name": "ピエロ"
+  },
+  {
+   "text": "👻",
+   "category": "顔",
+   "reading": "おばけ",
+   "keywords": "おばけ",
+   "name": "おばけ"
+  },
+  {
+   "text": "👽",
+   "category": "顔",
+   "reading": "うちゅうじん",
+   "keywords": "宇宙人",
+   "name": "宇宙人"
+  },
+  {
+   "text": "🤖",
+   "category": "顔",
+   "reading": "ロボット",
+   "keywords": "ロボット",
+   "name": "ロボット"
+  },
+  {
+   "text": "🎃",
+   "category": "顔",
+   "reading": "ハロウィン",
+   "keywords": "かぼちゃ",
+   "name": "かぼちゃ"
+  },
+  {
+   "text": "👍",
+   "category": "人・手",
+   "reading": "いいね",
+   "keywords": "グッド",
+   "name": "グッド"
+  },
+  {
+   "text": "👎",
+   "category": "人・手",
+   "reading": "だめ",
+   "keywords": "バッド",
+   "name": "バッド"
+  },
+  {
+   "text": "👏",
+   "category": "人・手",
+   "reading": "はくしゅ",
+   "keywords": "拍手",
+   "name": "拍手"
+  },
+  {
+   "text": "🙌",
+   "category": "人・手",
+   "reading": "ばんざい",
+   "keywords": "万歳",
+   "name": "万歳"
+  },
+  {
+   "text": "🙏",
+   "category": "人・手",
+   "reading": "おねがい",
+   "keywords": "祈り",
+   "name": "祈り"
+  },
+  {
+   "text": "🤝",
+   "category": "人・手",
+   "reading": "あくしゅ",
+   "keywords": "握手",
+   "name": "握手"
+  },
+  {
+   "text": "✌️",
+   "category": "人・手",
+   "reading": "ピース",
+   "keywords": "ピース",
+   "name": "ピース"
+  },
+  {
+   "text": "🤞",
+   "category": "人・手",
+   "reading": "ねがい",
+   "keywords": "指クロス",
+   "name": "指クロス"
+  },
+  {
+   "text": "👌",
+   "category": "人・手",
+   "reading": "オッケー",
+   "keywords": "OK",
+   "name": "OK"
+  },
+  {
+   "text": "🤏",
+   "category": "人・手",
+   "reading": "すこし",
+   "keywords": "少し",
+   "name": "少し"
+  },
+  {
+   "text": "👋",
+   "category": "人・手",
+   "reading": "てをふる",
+   "keywords": "手振り",
+   "name": "手振り"
+  },
+  {
+   "text": "🖐️",
+   "category": "人・手",
+   "reading": "て",
+   "keywords": "手のひら",
+   "name": "手のひら"
+  },
+  {
+   "text": "✋",
+   "category": "人・手",
+   "reading": "て",
+   "keywords": "手",
+   "name": "手"
+  },
+  {
+   "text": "🤚",
+   "category": "人・手",
+   "reading": "て",
+   "keywords": "手の甲",
+   "name": "手の甲"
+  },
+  {
+   "text": "👊",
+   "category": "人・手",
+   "reading": "パンチ",
+   "keywords": "拳",
+   "name": "拳"
+  },
+  {
+   "text": "✊",
+   "category": "人・手",
+   "reading": "こぶし",
+   "keywords": "拳",
+   "name": "拳"
+  },
+  {
+   "text": "🤜",
+   "category": "人・手",
+   "reading": "こぶし",
+   "keywords": "右拳",
+   "name": "右拳"
+  },
+  {
+   "text": "🤛",
+   "category": "人・手",
+   "reading": "こぶし",
+   "keywords": "左拳",
+   "name": "左拳"
+  },
+  {
+   "text": "💪",
+   "category": "人・手",
+   "reading": "きんにく",
+   "keywords": "筋肉",
+   "name": "筋肉"
+  },
+  {
+   "text": "🦾",
+   "category": "人・手",
+   "reading": "きんにく",
+   "keywords": "義手",
+   "name": "義手"
+  },
+  {
+   "text": "👀",
+   "category": "人・手",
+   "reading": "め",
+   "keywords": "目",
+   "name": "目"
+  },
+  {
+   "text": "👁️",
+   "category": "人・手",
+   "reading": "め",
+   "keywords": "目玉",
+   "name": "目玉"
+  },
+  {
+   "text": "👂",
+   "category": "人・手",
+   "reading": "みみ",
+   "keywords": "耳",
+   "name": "耳"
+  },
+  {
+   "text": "👃",
+   "category": "人・手",
+   "reading": "はな",
+   "keywords": "鼻",
+   "name": "鼻"
+  },
+  {
+   "text": "👄",
+   "category": "人・手",
+   "reading": "くち",
+   "keywords": "口",
+   "name": "口"
+  },
+  {
+   "text": "💋",
+   "category": "人・手",
+   "reading": "キス",
+   "keywords": "唇",
+   "name": "唇"
+  },
+  {
+   "text": "🧠",
+   "category": "人・手",
+   "reading": "のう",
+   "keywords": "脳",
+   "name": "脳"
+  },
+  {
+   "text": "🦴",
+   "category": "人・手",
+   "reading": "ほね",
+   "keywords": "骨",
+   "name": "骨"
+  },
+  {
+   "text": "👶",
+   "category": "人・手",
+   "reading": "あかちゃん",
+   "keywords": "赤ちゃん",
+   "name": "赤ちゃん"
+  },
+  {
+   "text": "👧",
+   "category": "人・手",
+   "reading": "こども",
+   "keywords": "女の子",
+   "name": "女の子"
+  },
+  {
+   "text": "👦",
+   "category": "人・手",
+   "reading": "こども",
+   "keywords": "男の子",
+   "name": "男の子"
+  },
+  {
+   "text": "👩",
+   "category": "人・手",
+   "reading": "ひと",
+   "keywords": "女性",
+   "name": "女性"
+  },
+  {
+   "text": "👨",
+   "category": "人・手",
+   "reading": "ひと",
+   "keywords": "男性",
+   "name": "男性"
+  },
+  {
+   "text": "🧑",
+   "category": "人・手",
+   "reading": "ひと",
+   "keywords": "人",
+   "name": "人"
+  },
+  {
+   "text": "👵",
+   "category": "人・手",
+   "reading": "おばあさん",
+   "keywords": "おばあさん",
+   "name": "おばあさん"
+  },
+  {
+   "text": "👴",
+   "category": "人・手",
+   "reading": "おじいさん",
+   "keywords": "おじいさん",
+   "name": "おじいさん"
+  },
+  {
+   "text": "👮",
+   "category": "人・手",
+   "reading": "けいさつ",
+   "keywords": "警察",
+   "name": "警察"
+  },
+  {
+   "text": "🧑‍⚕️",
+   "category": "人・手",
+   "reading": "いしゃ",
+   "keywords": "医療",
+   "name": "医療"
+  },
+  {
+   "text": "🧑‍🎓",
+   "category": "人・手",
+   "reading": "がくせい",
+   "keywords": "学生",
+   "name": "学生"
+  },
+  {
+   "text": "🧑‍💻",
+   "category": "人・手",
+   "reading": "エンジニア",
+   "keywords": "開発者",
+   "name": "開発者"
+  },
+  {
+   "text": "🦸",
+   "category": "人・手",
+   "reading": "ヒーロー",
+   "keywords": "ヒーロー",
+   "name": "ヒーロー"
+  },
+  {
+   "text": "🧙",
+   "category": "人・手",
+   "reading": "まほう",
+   "keywords": "魔法使い",
+   "name": "魔法使い"
+  },
+  {
+   "text": "🧚",
+   "category": "人・手",
+   "reading": "ようせい",
+   "keywords": "妖精",
+   "name": "妖精"
+  },
+  {
+   "text": "🧛",
+   "category": "人・手",
+   "reading": "きゅうけつき",
+   "keywords": "吸血鬼",
+   "name": "吸血鬼"
+  },
+  {
+   "text": "🧟",
+   "category": "人・手",
+   "reading": "ゾンビ",
+   "keywords": "ゾンビ",
+   "name": "ゾンビ"
+  },
+  {
+   "text": "🫶",
+   "category": "人・手",
+   "reading": "ハート",
+   "keywords": "手ハート",
+   "name": "手ハート"
+  },
+  {
+   "text": "🤟",
+   "category": "人・手",
+   "reading": "すき",
+   "keywords": "アイラブユー",
+   "name": "アイラブユー"
+  },
+  {
+   "text": "🤘",
+   "category": "人・手",
+   "reading": "ロック",
+   "keywords": "ロック",
+   "name": "ロック"
+  },
+  {
+   "text": "👉",
+   "category": "人・手",
+   "reading": "ゆび",
+   "keywords": "右指し",
+   "name": "右指し"
+  },
+  {
+   "text": "👈",
+   "category": "人・手",
+   "reading": "ゆび",
+   "keywords": "左指し",
+   "name": "左指し"
+  },
+  {
+   "text": "👆",
+   "category": "人・手",
+   "reading": "ゆび",
+   "keywords": "上指し",
+   "name": "上指し"
+  },
+  {
+   "text": "👇",
+   "category": "人・手",
+   "reading": "ゆび",
+   "keywords": "下指し",
+   "name": "下指し"
+  },
+  {
+   "text": "☝️",
+   "category": "人・手",
+   "reading": "ゆび",
+   "keywords": "人差し指",
+   "name": "人差し指"
+  },
+  {
+   "text": "🖕",
+   "category": "人・手",
+   "reading": "ゆび",
+   "keywords": "中指",
+   "name": "中指"
+  },
+  {
+   "text": "🐶",
+   "category": "動物",
+   "reading": "いぬ",
+   "keywords": "犬",
+   "name": "犬"
+  },
+  {
+   "text": "🐱",
+   "category": "動物",
+   "reading": "ねこ",
+   "keywords": "猫",
+   "name": "猫"
+  },
+  {
+   "text": "🐭",
+   "category": "動物",
+   "reading": "ねずみ",
+   "keywords": "ねずみ",
+   "name": "ねずみ"
+  },
+  {
+   "text": "🐹",
+   "category": "動物",
+   "reading": "ハムスター",
+   "keywords": "ハムスター",
+   "name": "ハムスター"
+  },
+  {
+   "text": "🐰",
+   "category": "動物",
+   "reading": "うさぎ",
+   "keywords": "うさぎ",
+   "name": "うさぎ"
+  },
+  {
+   "text": "🦊",
+   "category": "動物",
+   "reading": "きつね",
+   "keywords": "きつね",
+   "name": "きつね"
+  },
+  {
+   "text": "🐻",
+   "category": "動物",
+   "reading": "くま",
+   "keywords": "くま",
+   "name": "くま"
+  },
+  {
+   "text": "🐼",
+   "category": "動物",
+   "reading": "パンダ",
+   "keywords": "パンダ",
+   "name": "パンダ"
+  },
+  {
+   "text": "🐨",
+   "category": "動物",
+   "reading": "コアラ",
+   "keywords": "コアラ",
+   "name": "コアラ"
+  },
+  {
+   "text": "🐯",
+   "category": "動物",
+   "reading": "とら",
+   "keywords": "虎",
+   "name": "虎"
+  },
+  {
+   "text": "🦁",
+   "category": "動物",
+   "reading": "ライオン",
+   "keywords": "ライオン",
+   "name": "ライオン"
+  },
+  {
+   "text": "🐮",
+   "category": "動物",
+   "reading": "うし",
+   "keywords": "牛",
+   "name": "牛"
+  },
+  {
+   "text": "🐷",
+   "category": "動物",
+   "reading": "ぶた",
+   "keywords": "豚",
+   "name": "豚"
+  },
+  {
+   "text": "🐸",
+   "category": "動物",
+   "reading": "かえる",
+   "keywords": "蛙",
+   "name": "蛙"
+  },
+  {
+   "text": "🐵",
+   "category": "動物",
+   "reading": "さる",
+   "keywords": "猿",
+   "name": "猿"
+  },
+  {
+   "text": "🙈",
+   "category": "動物",
+   "reading": "さる",
+   "keywords": "見ざる",
+   "name": "見ざる"
+  },
+  {
+   "text": "🙉",
+   "category": "動物",
+   "reading": "さる",
+   "keywords": "聞かざる",
+   "name": "聞かざる"
+  },
+  {
+   "text": "🙊",
+   "category": "動物",
+   "reading": "さる",
+   "keywords": "言わざる",
+   "name": "言わざる"
+  },
+  {
+   "text": "🐔",
+   "category": "動物",
+   "reading": "にわとり",
+   "keywords": "鶏",
+   "name": "鶏"
+  },
+  {
+   "text": "🐧",
+   "category": "動物",
+   "reading": "ペンギン",
+   "keywords": "ペンギン",
+   "name": "ペンギン"
+  },
+  {
+   "text": "🐦",
+   "category": "動物",
+   "reading": "とり",
+   "keywords": "鳥",
+   "name": "鳥"
+  },
+  {
+   "text": "🦉",
+   "category": "動物",
+   "reading": "ふくろう",
+   "keywords": "ふくろう",
+   "name": "ふくろう"
+  },
+  {
+   "text": "🦄",
+   "category": "動物",
+   "reading": "ユニコーン",
+   "keywords": "ユニコーン",
+   "name": "ユニコーン"
+  },
+  {
+   "text": "🐴",
+   "category": "動物",
+   "reading": "うま",
+   "keywords": "馬",
+   "name": "馬"
+  },
+  {
+   "text": "🐝",
+   "category": "動物",
+   "reading": "はち",
+   "keywords": "蜂",
+   "name": "蜂"
+  },
+  {
+   "text": "🦋",
+   "category": "動物",
+   "reading": "ちょう",
+   "keywords": "蝶",
+   "name": "蝶"
+  },
+  {
+   "text": "🐌",
+   "category": "動物",
+   "reading": "かたつむり",
+   "keywords": "かたつむり",
+   "name": "かたつむり"
+  },
+  {
+   "text": "🐞",
+   "category": "動物",
+   "reading": "てんとうむし",
+   "keywords": "てんとう虫",
+   "name": "てんとう虫"
+  },
+  {
+   "text": "🐜",
+   "category": "動物",
+   "reading": "あり",
+   "keywords": "蟻",
+   "name": "蟻"
+  },
+  {
+   "text": "🕷️",
+   "category": "動物",
+   "reading": "くも",
+   "keywords": "蜘蛛",
+   "name": "蜘蛛"
+  },
+  {
+   "text": "🐢",
+   "category": "動物",
+   "reading": "かめ",
+   "keywords": "亀",
+   "name": "亀"
+  },
+  {
+   "text": "🐍",
+   "category": "動物",
+   "reading": "へび",
+   "keywords": "蛇",
+   "name": "蛇"
+  },
+  {
+   "text": "🦎",
+   "category": "動物",
+   "reading": "とかげ",
+   "keywords": "とかげ",
+   "name": "とかげ"
+  },
+  {
+   "text": "🐙",
+   "category": "動物",
+   "reading": "たこ",
+   "keywords": "蛸",
+   "name": "蛸"
+  },
+  {
+   "text": "🦑",
+   "category": "動物",
+   "reading": "いか",
+   "keywords": "烏賊",
+   "name": "烏賊"
+  },
+  {
+   "text": "🦐",
+   "category": "動物",
+   "reading": "えび",
+   "keywords": "海老",
+   "name": "海老"
+  },
+  {
+   "text": "🦀",
+   "category": "動物",
+   "reading": "かに",
+   "keywords": "蟹",
+   "name": "蟹"
+  },
+  {
+   "text": "🐡",
+   "category": "動物",
+   "reading": "ふぐ",
+   "keywords": "河豚",
+   "name": "河豚"
+  },
+  {
+   "text": "🐠",
+   "category": "動物",
+   "reading": "さかな",
+   "keywords": "熱帯魚",
+   "name": "熱帯魚"
+  },
+  {
+   "text": "🐟",
+   "category": "動物",
+   "reading": "さかな",
+   "keywords": "魚",
+   "name": "魚"
+  },
+  {
+   "text": "🐬",
+   "category": "動物",
+   "reading": "いるか",
+   "keywords": "イルカ",
+   "name": "イルカ"
+  },
+  {
+   "text": "🐳",
+   "category": "動物",
+   "reading": "くじら",
+   "keywords": "鯨",
+   "name": "鯨"
+  },
+  {
+   "text": "🦈",
+   "category": "動物",
+   "reading": "さめ",
+   "keywords": "鮫",
+   "name": "鮫"
+  },
+  {
+   "text": "🐊",
+   "category": "動物",
+   "reading": "わに",
+   "keywords": "鰐",
+   "name": "鰐"
+  },
+  {
+   "text": "🐅",
+   "category": "動物",
+   "reading": "とら",
+   "keywords": "虎",
+   "name": "虎"
+  },
+  {
+   "text": "🐆",
+   "category": "動物",
+   "reading": "ひょう",
+   "keywords": "豹",
+   "name": "豹"
+  },
+  {
+   "text": "🦓",
+   "category": "動物",
+   "reading": "しまうま",
+   "keywords": "しまうま",
+   "name": "しまうま"
+  },
+  {
+   "text": "🦍",
+   "category": "動物",
+   "reading": "ゴリラ",
+   "keywords": "ゴリラ",
+   "name": "ゴリラ"
+  },
+  {
+   "text": "🐘",
+   "category": "動物",
+   "reading": "ぞう",
+   "keywords": "象",
+   "name": "象"
+  },
+  {
+   "text": "🦛",
+   "category": "動物",
+   "reading": "かば",
+   "keywords": "河馬",
+   "name": "河馬"
+  },
+  {
+   "text": "🦏",
+   "category": "動物",
+   "reading": "さい",
+   "keywords": "犀",
+   "name": "犀"
+  },
+  {
+   "text": "🐪",
+   "category": "動物",
+   "reading": "らくだ",
+   "keywords": "らくだ",
+   "name": "らくだ"
+  },
+  {
+   "text": "🦒",
+   "category": "動物",
+   "reading": "きりん",
+   "keywords": "きりん",
+   "name": "きりん"
+  },
+  {
+   "text": "🦘",
+   "category": "動物",
+   "reading": "カンガルー",
+   "keywords": "カンガルー",
+   "name": "カンガルー"
+  },
+  {
+   "text": "🐃",
+   "category": "動物",
+   "reading": "すいぎゅう",
+   "keywords": "水牛",
+   "name": "水牛"
+  },
+  {
+   "text": "🐂",
+   "category": "動物",
+   "reading": "うし",
+   "keywords": "雄牛",
+   "name": "雄牛"
+  },
+  {
+   "text": "🐄",
+   "category": "動物",
+   "reading": "うし",
+   "keywords": "牛",
+   "name": "牛"
+  },
+  {
+   "text": "🐎",
+   "category": "動物",
+   "reading": "うま",
+   "keywords": "馬",
+   "name": "馬"
+  },
+  {
+   "text": "🐖",
+   "category": "動物",
+   "reading": "ぶた",
+   "keywords": "豚",
+   "name": "豚"
+  },
+  {
+   "text": "🐏",
+   "category": "動物",
+   "reading": "ひつじ",
+   "keywords": "羊",
+   "name": "羊"
+  },
+  {
+   "text": "🐑",
+   "category": "動物",
+   "reading": "ひつじ",
+   "keywords": "羊",
+   "name": "羊"
+  },
+  {
+   "text": "🦙",
+   "category": "動物",
+   "reading": "アルパカ",
+   "keywords": "アルパカ",
+   "name": "アルパカ"
+  },
+  {
+   "text": "🐐",
+   "category": "動物",
+   "reading": "やぎ",
+   "keywords": "山羊",
+   "name": "山羊"
+  },
+  {
+   "text": "🦌",
+   "category": "動物",
+   "reading": "しか",
+   "keywords": "鹿",
+   "name": "鹿"
+  },
+  {
+   "text": "🐕",
+   "category": "動物",
+   "reading": "いぬ",
+   "keywords": "犬",
+   "name": "犬"
+  },
+  {
+   "text": "🐩",
+   "category": "動物",
+   "reading": "いぬ",
+   "keywords": "プードル",
+   "name": "プードル"
+  },
+  {
+   "text": "🦮",
+   "category": "動物",
+   "reading": "いぬ",
+   "keywords": "盲導犬",
+   "name": "盲導犬"
+  },
+  {
+   "text": "🐈",
+   "category": "動物",
+   "reading": "ねこ",
+   "keywords": "猫",
+   "name": "猫"
+  },
+  {
+   "text": "🐈‍⬛",
+   "category": "動物",
+   "reading": "ねこ",
+   "keywords": "黒猫",
+   "name": "黒猫"
+  },
+  {
+   "text": "🦢",
+   "category": "動物",
+   "reading": "はくちょう",
+   "keywords": "白鳥",
+   "name": "白鳥"
+  },
+  {
+   "text": "🕊️",
+   "category": "動物",
+   "reading": "はと",
+   "keywords": "鳩",
+   "name": "鳩"
+  },
+  {
+   "text": "🦩",
+   "category": "動物",
+   "reading": "フラミンゴ",
+   "keywords": "フラミンゴ",
+   "name": "フラミンゴ"
+  },
+  {
+   "text": "🦚",
+   "category": "動物",
+   "reading": "くじゃく",
+   "keywords": "孔雀",
+   "name": "孔雀"
+  },
+  {
+   "text": "🦜",
+   "category": "動物",
+   "reading": "おうむ",
+   "keywords": "オウム",
+   "name": "オウム"
+  },
+  {
+   "text": "🍎",
+   "category": "食べ物",
+   "reading": "りんご",
+   "keywords": "りんご",
+   "name": "りんご"
+  },
+  {
+   "text": "🍏",
+   "category": "食べ物",
+   "reading": "りんご",
+   "keywords": "青りんご",
+   "name": "青りんご"
+  },
+  {
+   "text": "🍐",
+   "category": "食べ物",
+   "reading": "なし",
+   "keywords": "梨",
+   "name": "梨"
+  },
+  {
+   "text": "🍊",
+   "category": "食べ物",
+   "reading": "みかん",
+   "keywords": "みかん",
+   "name": "みかん"
+  },
+  {
+   "text": "🍋",
+   "category": "食べ物",
+   "reading": "レモン",
+   "keywords": "レモン",
+   "name": "レモン"
+  },
+  {
+   "text": "🍌",
+   "category": "食べ物",
+   "reading": "バナナ",
+   "keywords": "バナナ",
+   "name": "バナナ"
+  },
+  {
+   "text": "🍉",
+   "category": "食べ物",
+   "reading": "すいか",
+   "keywords": "すいか",
+   "name": "すいか"
+  },
+  {
+   "text": "🍇",
+   "category": "食べ物",
+   "reading": "ぶどう",
+   "keywords": "ぶどう",
+   "name": "ぶどう"
+  },
+  {
+   "text": "🍓",
+   "category": "食べ物",
+   "reading": "いちご",
+   "keywords": "いちご",
+   "name": "いちご"
+  },
+  {
+   "text": "🫐",
+   "category": "食べ物",
+   "reading": "ブルーベリー",
+   "keywords": "ブルーベリー",
+   "name": "ブルーベリー"
+  },
+  {
+   "text": "🍈",
+   "category": "食べ物",
+   "reading": "メロン",
+   "keywords": "メロン",
+   "name": "メロン"
+  },
+  {
+   "text": "🍒",
+   "category": "食べ物",
+   "reading": "さくらんぼ",
+   "keywords": "さくらんぼ",
+   "name": "さくらんぼ"
+  },
+  {
+   "text": "🍑",
+   "category": "食べ物",
+   "reading": "もも",
+   "keywords": "桃",
+   "name": "桃"
+  },
+  {
+   "text": "🥭",
+   "category": "食べ物",
+   "reading": "マンゴー",
+   "keywords": "マンゴー",
+   "name": "マンゴー"
+  },
+  {
+   "text": "🍍",
+   "category": "食べ物",
+   "reading": "パイナップル",
+   "keywords": "パイナップル",
+   "name": "パイナップル"
+  },
+  {
+   "text": "🥥",
+   "category": "食べ物",
+   "reading": "ココナッツ",
+   "keywords": "ココナッツ",
+   "name": "ココナッツ"
+  },
+  {
+   "text": "🥝",
+   "category": "食べ物",
+   "reading": "キウイ",
+   "keywords": "キウイ",
+   "name": "キウイ"
+  },
+  {
+   "text": "🍅",
+   "category": "食べ物",
+   "reading": "トマト",
+   "keywords": "トマト",
+   "name": "トマト"
+  },
+  {
+   "text": "🍆",
+   "category": "食べ物",
+   "reading": "なす",
+   "keywords": "茄子",
+   "name": "茄子"
+  },
+  {
+   "text": "🥑",
+   "category": "食べ物",
+   "reading": "アボカド",
+   "keywords": "アボカド",
+   "name": "アボカド"
+  },
+  {
+   "text": "🥦",
+   "category": "食べ物",
+   "reading": "ブロッコリー",
+   "keywords": "ブロッコリー",
+   "name": "ブロッコリー"
+  },
+  {
+   "text": "🥬",
+   "category": "食べ物",
+   "reading": "やさい",
+   "keywords": "葉野菜",
+   "name": "葉野菜"
+  },
+  {
+   "text": "🥒",
+   "category": "食べ物",
+   "reading": "きゅうり",
+   "keywords": "きゅうり",
+   "name": "きゅうり"
+  },
+  {
+   "text": "🌶️",
+   "category": "食べ物",
+   "reading": "とうがらし",
+   "keywords": "唐辛子",
+   "name": "唐辛子"
+  },
+  {
+   "text": "🫑",
+   "category": "食べ物",
+   "reading": "ピーマン",
+   "keywords": "ピーマン",
+   "name": "ピーマン"
+  },
+  {
+   "text": "🌽",
+   "category": "食べ物",
+   "reading": "とうもろこし",
+   "keywords": "とうもろこし",
+   "name": "とうもろこし"
+  },
+  {
+   "text": "🥕",
+   "category": "食べ物",
+   "reading": "にんじん",
+   "keywords": "人参",
+   "name": "人参"
+  },
+  {
+   "text": "🧄",
+   "category": "食べ物",
+   "reading": "にんにく",
+   "keywords": "にんにく",
+   "name": "にんにく"
+  },
+  {
+   "text": "🧅",
+   "category": "食べ物",
+   "reading": "たまねぎ",
+   "keywords": "玉ねぎ",
+   "name": "玉ねぎ"
+  },
+  {
+   "text": "🥔",
+   "category": "食べ物",
+   "reading": "じゃがいも",
+   "keywords": "じゃがいも",
+   "name": "じゃがいも"
+  },
+  {
+   "text": "🍠",
+   "category": "食べ物",
+   "reading": "さつまいも",
+   "keywords": "さつまいも",
+   "name": "さつまいも"
+  },
+  {
+   "text": "🥐",
+   "category": "食べ物",
+   "reading": "クロワッサン",
+   "keywords": "クロワッサン",
+   "name": "クロワッサン"
+  },
+  {
+   "text": "🍞",
+   "category": "食べ物",
+   "reading": "パン",
+   "keywords": "パン",
+   "name": "パン"
+  },
+  {
+   "text": "🥖",
+   "category": "食べ物",
+   "reading": "パン",
+   "keywords": "バゲット",
+   "name": "バゲット"
+  },
+  {
+   "text": "🧀",
+   "category": "食べ物",
+   "reading": "チーズ",
+   "keywords": "チーズ",
+   "name": "チーズ"
+  },
+  {
+   "text": "🥚",
+   "category": "食べ物",
+   "reading": "たまご",
+   "keywords": "卵",
+   "name": "卵"
+  },
+  {
+   "text": "🍳",
+   "category": "食べ物",
+   "reading": "めだまやき",
+   "keywords": "目玉焼き",
+   "name": "目玉焼き"
+  },
+  {
+   "text": "🥞",
+   "category": "食べ物",
+   "reading": "パンケーキ",
+   "keywords": "パンケーキ",
+   "name": "パンケーキ"
+  },
+  {
+   "text": "🧇",
+   "category": "食べ物",
+   "reading": "ワッフル",
+   "keywords": "ワッフル",
+   "name": "ワッフル"
+  },
+  {
+   "text": "🥓",
+   "category": "食べ物",
+   "reading": "ベーコン",
+   "keywords": "ベーコン",
+   "name": "ベーコン"
+  },
+  {
+   "text": "🍗",
+   "category": "食べ物",
+   "reading": "にく",
+   "keywords": "鶏もも",
+   "name": "鶏もも"
+  },
+  {
+   "text": "🍖",
+   "category": "食べ物",
+   "reading": "にく",
+   "keywords": "肉",
+   "name": "肉"
+  },
+  {
+   "text": "🦴",
+   "category": "食べ物",
+   "reading": "ほね",
+   "keywords": "骨",
+   "name": "骨"
+  },
+  {
+   "text": "🌭",
+   "category": "食べ物",
+   "reading": "ホットドッグ",
+   "keywords": "ホットドッグ",
+   "name": "ホットドッグ"
+  },
+  {
+   "text": "🍔",
+   "category": "食べ物",
+   "reading": "ハンバーガー",
+   "keywords": "ハンバーガー",
+   "name": "ハンバーガー"
+  },
+  {
+   "text": "🍟",
+   "category": "食べ物",
+   "reading": "ポテト",
+   "keywords": "フライドポテト",
+   "name": "フライドポテト"
+  },
+  {
+   "text": "🍕",
+   "category": "食べ物",
+   "reading": "ピザ",
+   "keywords": "ピザ",
+   "name": "ピザ"
+  },
+  {
+   "text": "🥪",
+   "category": "食べ物",
+   "reading": "サンドイッチ",
+   "keywords": "サンドイッチ",
+   "name": "サンドイッチ"
+  },
+  {
+   "text": "🌮",
+   "category": "食べ物",
+   "reading": "タコス",
+   "keywords": "タコス",
+   "name": "タコス"
+  },
+  {
+   "text": "🌯",
+   "category": "食べ物",
+   "reading": "ブリトー",
+   "keywords": "ブリトー",
+   "name": "ブリトー"
+  },
+  {
+   "text": "🥗",
+   "category": "食べ物",
+   "reading": "サラダ",
+   "keywords": "サラダ",
+   "name": "サラダ"
+  },
+  {
+   "text": "🍿",
+   "category": "食べ物",
+   "reading": "ポップコーン",
+   "keywords": "ポップコーン",
+   "name": "ポップコーン"
+  },
+  {
+   "text": "🧈",
+   "category": "食べ物",
+   "reading": "バター",
+   "keywords": "バター",
+   "name": "バター"
+  },
+  {
+   "text": "🧂",
+   "category": "食べ物",
+   "reading": "しお",
+   "keywords": "塩",
+   "name": "塩"
+  },
+  {
+   "text": "🥫",
+   "category": "食べ物",
+   "reading": "かんづめ",
+   "keywords": "缶詰",
+   "name": "缶詰"
+  },
+  {
+   "text": "🍱",
+   "category": "食べ物",
+   "reading": "べんとう",
+   "keywords": "弁当",
+   "name": "弁当"
+  },
+  {
+   "text": "🍘",
+   "category": "食べ物",
+   "reading": "せんべい",
+   "keywords": "せんべい",
+   "name": "せんべい"
+  },
+  {
+   "text": "🍙",
+   "category": "食べ物",
+   "reading": "おにぎり",
+   "keywords": "おにぎり",
+   "name": "おにぎり"
+  },
+  {
+   "text": "🍚",
+   "category": "食べ物",
+   "reading": "ごはん",
+   "keywords": "ご飯",
+   "name": "ご飯"
+  },
+  {
+   "text": "🍛",
+   "category": "食べ物",
+   "reading": "カレー",
+   "keywords": "カレー",
+   "name": "カレー"
+  },
+  {
+   "text": "🍜",
+   "category": "食べ物",
+   "reading": "ラーメン",
+   "keywords": "ラーメン",
+   "name": "ラーメン"
+  },
+  {
+   "text": "🍝",
+   "category": "食べ物",
+   "reading": "パスタ",
+   "keywords": "パスタ",
+   "name": "パスタ"
+  },
+  {
+   "text": "🍠",
+   "category": "食べ物",
+   "reading": "やきいも",
+   "keywords": "焼き芋",
+   "name": "焼き芋"
+  },
+  {
+   "text": "🍢",
+   "category": "食べ物",
+   "reading": "おでん",
+   "keywords": "おでん",
+   "name": "おでん"
+  },
+  {
+   "text": "🍣",
+   "category": "食べ物",
+   "reading": "すし",
+   "keywords": "寿司",
+   "name": "寿司"
+  },
+  {
+   "text": "🍤",
+   "category": "食べ物",
+   "reading": "えびふらい",
+   "keywords": "海老フライ",
+   "name": "海老フライ"
+  },
+  {
+   "text": "🍥",
+   "category": "食べ物",
+   "reading": "なると",
+   "keywords": "なると",
+   "name": "なると"
+  },
+  {
+   "text": "🥮",
+   "category": "食べ物",
+   "reading": "げっぺい",
+   "keywords": "月餅",
+   "name": "月餅"
+  },
+  {
+   "text": "🍡",
+   "category": "食べ物",
+   "reading": "だんご",
+   "keywords": "団子",
+   "name": "団子"
+  },
+  {
+   "text": "🥟",
+   "category": "食べ物",
+   "reading": "ぎょうざ",
+   "keywords": "餃子",
+   "name": "餃子"
+  },
+  {
+   "text": "🥠",
+   "category": "食べ物",
+   "reading": "フォーチュンクッキー",
+   "keywords": "フォーチュンクッキー",
+   "name": "フォーチュンクッキー"
+  },
+  {
+   "text": "🥡",
+   "category": "食べ物",
+   "reading": "テイクアウト",
+   "keywords": "持ち帰り",
+   "name": "持ち帰り"
+  },
+  {
+   "text": "🍦",
+   "category": "食べ物",
+   "reading": "ソフトクリーム",
+   "keywords": "ソフトクリーム",
+   "name": "ソフトクリーム"
+  },
+  {
+   "text": "🍧",
+   "category": "食べ物",
+   "reading": "かきごおり",
+   "keywords": "かき氷",
+   "name": "かき氷"
+  },
+  {
+   "text": "🍨",
+   "category": "食べ物",
+   "reading": "アイス",
+   "keywords": "アイスクリーム",
+   "name": "アイスクリーム"
+  },
+  {
+   "text": "🍩",
+   "category": "食べ物",
+   "reading": "ドーナツ",
+   "keywords": "ドーナツ",
+   "name": "ドーナツ"
+  },
+  {
+   "text": "🍪",
+   "category": "食べ物",
+   "reading": "クッキー",
+   "keywords": "クッキー",
+   "name": "クッキー"
+  },
+  {
+   "text": "🎂",
+   "category": "食べ物",
+   "reading": "ケーキ",
+   "keywords": "誕生日ケーキ",
+   "name": "誕生日ケーキ"
+  },
+  {
+   "text": "🍰",
+   "category": "食べ物",
+   "reading": "ケーキ",
+   "keywords": "ショートケーキ",
+   "name": "ショートケーキ"
+  },
+  {
+   "text": "🧁",
+   "category": "食べ物",
+   "reading": "カップケーキ",
+   "keywords": "カップケーキ",
+   "name": "カップケーキ"
+  },
+  {
+   "text": "🥧",
+   "category": "食べ物",
+   "reading": "パイ",
+   "keywords": "パイ",
+   "name": "パイ"
+  },
+  {
+   "text": "🍫",
+   "category": "食べ物",
+   "reading": "チョコレート",
+   "keywords": "チョコレート",
+   "name": "チョコレート"
+  },
+  {
+   "text": "🍬",
+   "category": "食べ物",
+   "reading": "あめ",
+   "keywords": "飴",
+   "name": "飴"
+  },
+  {
+   "text": "🍭",
+   "category": "食べ物",
+   "reading": "あめ",
+   "keywords": "ペロペロキャンディ",
+   "name": "ペロペロキャンディ"
+  },
+  {
+   "text": "🍮",
+   "category": "食べ物",
+   "reading": "プリン",
+   "keywords": "プリン",
+   "name": "プリン"
+  },
+  {
+   "text": "🍯",
+   "category": "食べ物",
+   "reading": "はちみつ",
+   "keywords": "蜂蜜",
+   "name": "蜂蜜"
+  },
+  {
+   "text": "🍼",
+   "category": "食べ物",
+   "reading": "ミルク",
+   "keywords": "哺乳瓶",
+   "name": "哺乳瓶"
+  },
+  {
+   "text": "🥛",
+   "category": "食べ物",
+   "reading": "ぎゅうにゅう",
+   "keywords": "牛乳",
+   "name": "牛乳"
+  },
+  {
+   "text": "☕",
+   "category": "食べ物",
+   "reading": "コーヒー",
+   "keywords": "コーヒー",
+   "name": "コーヒー"
+  },
+  {
+   "text": "🍵",
+   "category": "食べ物",
+   "reading": "おちゃ",
+   "keywords": "お茶",
+   "name": "お茶"
+  },
+  {
+   "text": "🍶",
+   "category": "食べ物",
+   "reading": "さけ",
+   "keywords": "日本酒",
+   "name": "日本酒"
+  },
+  {
+   "text": "🍺",
+   "category": "食べ物",
+   "reading": "ビール",
+   "keywords": "ビール",
+   "name": "ビール"
+  },
+  {
+   "text": "🍻",
+   "category": "食べ物",
+   "reading": "ビール",
+   "keywords": "乾杯",
+   "name": "乾杯"
+  },
+  {
+   "text": "🥂",
+   "category": "食べ物",
+   "reading": "かんぱい",
+   "keywords": "乾杯",
+   "name": "乾杯"
+  },
+  {
+   "text": "🍷",
+   "category": "食べ物",
+   "reading": "ワイン",
+   "keywords": "ワイン",
+   "name": "ワイン"
+  },
+  {
+   "text": "🥃",
+   "category": "食べ物",
+   "reading": "ウイスキー",
+   "keywords": "ウイスキー",
+   "name": "ウイスキー"
+  },
+  {
+   "text": "🍸",
+   "category": "食べ物",
+   "reading": "カクテル",
+   "keywords": "カクテル",
+   "name": "カクテル"
+  },
+  {
+   "text": "🍹",
+   "category": "食べ物",
+   "reading": "カクテル",
+   "keywords": "トロピカルドリンク",
+   "name": "トロピカルドリンク"
+  },
+  {
+   "text": "🧋",
+   "category": "食べ物",
+   "reading": "タピオカ",
+   "keywords": "タピオカ",
+   "name": "タピオカ"
+  },
+  {
+   "text": "🧃",
+   "category": "食べ物",
+   "reading": "ジュース",
+   "keywords": "ジュース",
+   "name": "ジュース"
+  },
+  {
+   "text": "🧉",
+   "category": "食べ物",
+   "reading": "マテちゃ",
+   "keywords": "マテ茶",
+   "name": "マテ茶"
+  },
+  {
+   "text": "🧊",
+   "category": "食べ物",
+   "reading": "こおり",
+   "keywords": "氷",
+   "name": "氷"
+  },
+  {
+   "text": "🌸",
+   "category": "自然・天気",
+   "reading": "さくら",
+   "keywords": "桜",
+   "name": "桜"
+  },
+  {
+   "text": "🌺",
+   "category": "自然・天気",
+   "reading": "はな",
+   "keywords": "ハイビスカス",
+   "name": "ハイビスカス"
+  },
+  {
+   "text": "🌻",
+   "category": "自然・天気",
+   "reading": "ひまわり",
+   "keywords": "ひまわり",
+   "name": "ひまわり"
+  },
+  {
+   "text": "🌹",
+   "category": "自然・天気",
+   "reading": "ばら",
+   "keywords": "薔薇",
+   "name": "薔薇"
+  },
+  {
+   "text": "🌷",
+   "category": "自然・天気",
+   "reading": "チューリップ",
+   "keywords": "チューリップ",
+   "name": "チューリップ"
+  },
+  {
+   "text": "🌼",
+   "category": "自然・天気",
+   "reading": "はな",
+   "keywords": "花",
+   "name": "花"
+  },
+  {
+   "text": "💐",
+   "category": "自然・天気",
+   "reading": "はなたば",
+   "keywords": "花束",
+   "name": "花束"
+  },
+  {
+   "text": "🌱",
+   "category": "自然・天気",
+   "reading": "め",
+   "keywords": "芽",
+   "name": "芽"
+  },
+  {
+   "text": "🌲",
+   "category": "自然・天気",
+   "reading": "き",
+   "keywords": "針葉樹",
+   "name": "針葉樹"
+  },
+  {
+   "text": "🌳",
+   "category": "自然・天気",
+   "reading": "き",
+   "keywords": "木",
+   "name": "木"
+  },
+  {
+   "text": "🌴",
+   "category": "自然・天気",
+   "reading": "やし",
+   "keywords": "椰子",
+   "name": "椰子"
+  },
+  {
+   "text": "🍀",
+   "category": "自然・天気",
+   "reading": "クローバー",
+   "keywords": "四つ葉",
+   "name": "四つ葉"
+  },
+  {
+   "text": "🍁",
+   "category": "自然・天気",
+   "reading": "もみじ",
+   "keywords": "もみじ",
+   "name": "もみじ"
+  },
+  {
+   "text": "🍂",
+   "category": "自然・天気",
+   "reading": "おちば",
+   "keywords": "落ち葉",
+   "name": "落ち葉"
+  },
+  {
+   "text": "🍃",
+   "category": "自然・天気",
+   "reading": "は",
+   "keywords": "葉",
+   "name": "葉"
+  },
+  {
+   "text": "☀️",
+   "category": "自然・天気",
+   "reading": "たいよう",
+   "keywords": "太陽",
+   "name": "太陽"
+  },
+  {
+   "text": "🌤️",
+   "category": "自然・天気",
+   "reading": "はれ",
+   "keywords": "晴れ",
+   "name": "晴れ"
+  },
+  {
+   "text": "⛅",
+   "category": "自然・天気",
+   "reading": "くもり",
+   "keywords": "曇り",
+   "name": "曇り"
+  },
+  {
+   "text": "☁️",
+   "category": "自然・天気",
+   "reading": "くも",
+   "keywords": "雲",
+   "name": "雲"
+  },
+  {
+   "text": "🌧️",
+   "category": "自然・天気",
+   "reading": "あめ",
+   "keywords": "雨",
+   "name": "雨"
+  },
+  {
+   "text": "⛈️",
+   "category": "自然・天気",
+   "reading": "かみなり",
+   "keywords": "雷雨",
+   "name": "雷雨"
+  },
+  {
+   "text": "🌩️",
+   "category": "自然・天気",
+   "reading": "かみなり",
+   "keywords": "雷",
+   "name": "雷"
+  },
+  {
+   "text": "🌨️",
+   "category": "自然・天気",
+   "reading": "ゆき",
+   "keywords": "雪",
+   "name": "雪"
+  },
+  {
+   "text": "❄️",
+   "category": "自然・天気",
+   "reading": "ゆき",
+   "keywords": "雪の結晶",
+   "name": "雪の結晶"
+  },
+  {
+   "text": "☃️",
+   "category": "自然・天気",
+   "reading": "ゆきだるま",
+   "keywords": "雪だるま",
+   "name": "雪だるま"
+  },
+  {
+   "text": "⛄",
+   "category": "自然・天気",
+   "reading": "ゆきだるま",
+   "keywords": "雪だるま",
+   "name": "雪だるま"
+  },
+  {
+   "text": "🌈",
+   "category": "自然・天気",
+   "reading": "にじ",
+   "keywords": "虹",
+   "name": "虹"
+  },
+  {
+   "text": "🔥",
+   "category": "自然・天気",
+   "reading": "ひ",
+   "keywords": "火",
+   "name": "火"
+  },
+  {
+   "text": "💧",
+   "category": "自然・天気",
+   "reading": "みず",
+   "keywords": "水滴",
+   "name": "水滴"
+  },
+  {
+   "text": "🌊",
+   "category": "自然・天気",
+   "reading": "なみ",
+   "keywords": "波",
+   "name": "波"
+  },
+  {
+   "text": "⭐",
+   "category": "自然・天気",
+   "reading": "ほし",
+   "keywords": "星",
+   "name": "星"
+  },
+  {
+   "text": "🌟",
+   "category": "自然・天気",
+   "reading": "ほし",
+   "keywords": "輝く星",
+   "name": "輝く星"
+  },
+  {
+   "text": "✨",
+   "category": "自然・天気",
+   "reading": "きらきら",
+   "keywords": "きらきら",
+   "name": "きらきら"
+  },
+  {
+   "text": "💫",
+   "category": "自然・天気",
+   "reading": "ほし",
+   "keywords": "流れ星",
+   "name": "流れ星"
+  },
+  {
+   "text": "🌙",
+   "category": "自然・天気",
+   "reading": "つき",
+   "keywords": "三日月",
+   "name": "三日月"
+  },
+  {
+   "text": "🌕",
+   "category": "自然・天気",
+   "reading": "まんげつ",
+   "keywords": "満月",
+   "name": "満月"
+  },
+  {
+   "text": "🌍",
+   "category": "自然・天気",
+   "reading": "ちきゅう",
+   "keywords": "地球",
+   "name": "地球"
+  },
+  {
+   "text": "🪐",
+   "category": "自然・天気",
+   "reading": "わくせい",
+   "keywords": "惑星",
+   "name": "惑星"
+  },
+  {
+   "text": "☄️",
+   "category": "自然・天気",
+   "reading": "すいせい",
+   "keywords": "彗星",
+   "name": "彗星"
+  },
+  {
+   "text": "🌋",
+   "category": "自然・天気",
+   "reading": "かざん",
+   "keywords": "火山",
+   "name": "火山"
+  },
+  {
+   "text": "🏔️",
+   "category": "自然・天気",
+   "reading": "やま",
+   "keywords": "山",
+   "name": "山"
+  },
+  {
+   "text": "🏖️",
+   "category": "自然・天気",
+   "reading": "うみ",
+   "keywords": "ビーチ",
+   "name": "ビーチ"
+  },
+  {
+   "text": "🏝️",
+   "category": "自然・天気",
+   "reading": "しま",
+   "keywords": "島",
+   "name": "島"
+  },
+  {
+   "text": "🌅",
+   "category": "自然・天気",
+   "reading": "あさひ",
+   "keywords": "朝日",
+   "name": "朝日"
+  },
+  {
+   "text": "🌇",
+   "category": "自然・天気",
+   "reading": "ゆうやけ",
+   "keywords": "夕焼け",
+   "name": "夕焼け"
+  },
+  {
+   "text": "🌃",
+   "category": "自然・天気",
+   "reading": "よる",
+   "keywords": "夜景",
+   "name": "夜景"
+  },
+  {
+   "text": "🌌",
+   "category": "自然・天気",
+   "reading": "ほしぞら",
+   "keywords": "天の川",
+   "name": "天の川"
+  },
+  {
+   "text": "🌠",
+   "category": "自然・天気",
+   "reading": "ながれぼし",
+   "keywords": "流れ星",
+   "name": "流れ星"
+  },
+  {
+   "text": "🚗",
+   "category": "乗り物・場所",
+   "reading": "くるま",
+   "keywords": "車",
+   "name": "車"
+  },
+  {
+   "text": "🚕",
+   "category": "乗り物・場所",
+   "reading": "タクシー",
+   "keywords": "タクシー",
+   "name": "タクシー"
+  },
+  {
+   "text": "🚙",
+   "category": "乗り物・場所",
+   "reading": "くるま",
+   "keywords": "SUV",
+   "name": "SUV"
+  },
+  {
+   "text": "🚌",
+   "category": "乗り物・場所",
+   "reading": "バス",
+   "keywords": "バス",
+   "name": "バス"
+  },
+  {
+   "text": "🚎",
+   "category": "乗り物・場所",
+   "reading": "バス",
+   "keywords": "トロリーバス",
+   "name": "トロリーバス"
+  },
+  {
+   "text": "🏎️",
+   "category": "乗り物・場所",
+   "reading": "くるま",
+   "keywords": "レーシングカー",
+   "name": "レーシングカー"
+  },
+  {
+   "text": "🚓",
+   "category": "乗り物・場所",
+   "reading": "パトカー",
+   "keywords": "パトカー",
+   "name": "パトカー"
+  },
+  {
+   "text": "🚑",
+   "category": "乗り物・場所",
+   "reading": "きゅうきゅうしゃ",
+   "keywords": "救急車",
+   "name": "救急車"
+  },
+  {
+   "text": "🚒",
+   "category": "乗り物・場所",
+   "reading": "しょうぼうしゃ",
+   "keywords": "消防車",
+   "name": "消防車"
+  },
+  {
+   "text": "🚐",
+   "category": "乗り物・場所",
+   "reading": "くるま",
+   "keywords": "バン",
+   "name": "バン"
+  },
+  {
+   "text": "🛻",
+   "category": "乗り物・場所",
+   "reading": "くるま",
+   "keywords": "ピックアップ",
+   "name": "ピックアップ"
+  },
+  {
+   "text": "🚚",
+   "category": "乗り物・場所",
+   "reading": "トラック",
+   "keywords": "トラック",
+   "name": "トラック"
+  },
+  {
+   "text": "🚛",
+   "category": "乗り物・場所",
+   "reading": "トラック",
+   "keywords": "トレーラー",
+   "name": "トレーラー"
+  },
+  {
+   "text": "🚜",
+   "category": "乗り物・場所",
+   "reading": "トラクター",
+   "keywords": "トラクター",
+   "name": "トラクター"
+  },
+  {
+   "text": "🏍️",
+   "category": "乗り物・場所",
+   "reading": "バイク",
+   "keywords": "バイク",
+   "name": "バイク"
+  },
+  {
+   "text": "🛵",
+   "category": "乗り物・場所",
+   "reading": "バイク",
+   "keywords": "スクーター",
+   "name": "スクーター"
+  },
+  {
+   "text": "🚲",
+   "category": "乗り物・場所",
+   "reading": "じてんしゃ",
+   "keywords": "自転車",
+   "name": "自転車"
+  },
+  {
+   "text": "🛴",
+   "category": "乗り物・場所",
+   "reading": "キックボード",
+   "keywords": "キックボード",
+   "name": "キックボード"
+  },
+  {
+   "text": "🚂",
+   "category": "乗り物・場所",
+   "reading": "きしゃ",
+   "keywords": "機関車",
+   "name": "機関車"
+  },
+  {
+   "text": "🚃",
+   "category": "乗り物・場所",
+   "reading": "でんしゃ",
+   "keywords": "電車",
+   "name": "電車"
+  },
+  {
+   "text": "🚄",
+   "category": "乗り物・場所",
+   "reading": "しんかんせん",
+   "keywords": "新幹線",
+   "name": "新幹線"
+  },
+  {
+   "text": "🚅",
+   "category": "乗り物・場所",
+   "reading": "しんかんせん",
+   "keywords": "新幹線",
+   "name": "新幹線"
+  },
+  {
+   "text": "🚆",
+   "category": "乗り物・場所",
+   "reading": "でんしゃ",
+   "keywords": "電車",
+   "name": "電車"
+  },
+  {
+   "text": "🚇",
+   "category": "乗り物・場所",
+   "reading": "ちかてつ",
+   "keywords": "地下鉄",
+   "name": "地下鉄"
+  },
+  {
+   "text": "🚈",
+   "category": "乗り物・場所",
+   "reading": "でんしゃ",
+   "keywords": "ライトレール",
+   "name": "ライトレール"
+  },
+  {
+   "text": "🚊",
+   "category": "乗り物・場所",
+   "reading": "でんしゃ",
+   "keywords": "路面電車",
+   "name": "路面電車"
+  },
+  {
+   "text": "✈️",
+   "category": "乗り物・場所",
+   "reading": "ひこうき",
+   "keywords": "飛行機",
+   "name": "飛行機"
+  },
+  {
+   "text": "🛫",
+   "category": "乗り物・場所",
+   "reading": "ひこうき",
+   "keywords": "離陸",
+   "name": "離陸"
+  },
+  {
+   "text": "🛬",
+   "category": "乗り物・場所",
+   "reading": "ひこうき",
+   "keywords": "着陸",
+   "name": "着陸"
+  },
+  {
+   "text": "🚀",
+   "category": "乗り物・場所",
+   "reading": "ロケット",
+   "keywords": "ロケット",
+   "name": "ロケット"
+  },
+  {
+   "text": "🛸",
+   "category": "乗り物・場所",
+   "reading": "UFO",
+   "keywords": "UFO",
+   "name": "UFO"
+  },
+  {
+   "text": "🚁",
+   "category": "乗り物・場所",
+   "reading": "ヘリコプター",
+   "keywords": "ヘリコプター",
+   "name": "ヘリコプター"
+  },
+  {
+   "text": "⛵",
+   "category": "乗り物・場所",
+   "reading": "ふね",
+   "keywords": "ヨット",
+   "name": "ヨット"
+  },
+  {
+   "text": "🚢",
+   "category": "乗り物・場所",
+   "reading": "ふね",
+   "keywords": "船",
+   "name": "船"
+  },
+  {
+   "text": "🛳️",
+   "category": "乗り物・場所",
+   "reading": "ふね",
+   "keywords": "客船",
+   "name": "客船"
+  },
+  {
+   "text": "⛴️",
+   "category": "乗り物・場所",
+   "reading": "ふね",
+   "keywords": "フェリー",
+   "name": "フェリー"
+  },
+  {
+   "text": "🏠",
+   "category": "乗り物・場所",
+   "reading": "いえ",
+   "keywords": "家",
+   "name": "家"
+  },
+  {
+   "text": "🏡",
+   "category": "乗り物・場所",
+   "reading": "いえ",
+   "keywords": "庭付きの家",
+   "name": "庭付きの家"
+  },
+  {
+   "text": "🏢",
+   "category": "乗り物・場所",
+   "reading": "ビル",
+   "keywords": "ビル",
+   "name": "ビル"
+  },
+  {
+   "text": "🏥",
+   "category": "乗り物・場所",
+   "reading": "びょういん",
+   "keywords": "病院",
+   "name": "病院"
+  },
+  {
+   "text": "🏫",
+   "category": "乗り物・場所",
+   "reading": "がっこう",
+   "keywords": "学校",
+   "name": "学校"
+  },
+  {
+   "text": "🏨",
+   "category": "乗り物・場所",
+   "reading": "ホテル",
+   "keywords": "ホテル",
+   "name": "ホテル"
+  },
+  {
+   "text": "🏪",
+   "category": "乗り物・場所",
+   "reading": "コンビニ",
+   "keywords": "コンビニ",
+   "name": "コンビニ"
+  },
+  {
+   "text": "🏬",
+   "category": "乗り物・場所",
+   "reading": "デパート",
+   "keywords": "デパート",
+   "name": "デパート"
+  },
+  {
+   "text": "🏭",
+   "category": "乗り物・場所",
+   "reading": "こうじょう",
+   "keywords": "工場",
+   "name": "工場"
+  },
+  {
+   "text": "🏰",
+   "category": "乗り物・場所",
+   "reading": "しろ",
+   "keywords": "城",
+   "name": "城"
+  },
+  {
+   "text": "🗼",
+   "category": "乗り物・場所",
+   "reading": "とうきょうタワー",
+   "keywords": "東京タワー",
+   "name": "東京タワー"
+  },
+  {
+   "text": "🗽",
+   "category": "乗り物・場所",
+   "reading": "じゆうのめがみ",
+   "keywords": "自由の女神",
+   "name": "自由の女神"
+  },
+  {
+   "text": "⛩️",
+   "category": "乗り物・場所",
+   "reading": "じんじゃ",
+   "keywords": "神社",
+   "name": "神社"
+  },
+  {
+   "text": "🛕",
+   "category": "乗り物・場所",
+   "reading": "てら",
+   "keywords": "寺院",
+   "name": "寺院"
+  },
+  {
+   "text": "🕌",
+   "category": "乗り物・場所",
+   "reading": "モスク",
+   "keywords": "モスク",
+   "name": "モスク"
+  },
+  {
+   "text": "⛪",
+   "category": "乗り物・場所",
+   "reading": "きょうかい",
+   "keywords": "教会",
+   "name": "教会"
+  },
+  {
+   "text": "🌉",
+   "category": "乗り物・場所",
+   "reading": "はし",
+   "keywords": "橋",
+   "name": "橋"
+  },
+  {
+   "text": "🎡",
+   "category": "乗り物・場所",
+   "reading": "かんらんしゃ",
+   "keywords": "観覧車",
+   "name": "観覧車"
+  },
+  {
+   "text": "🎢",
+   "category": "乗り物・場所",
+   "reading": "ジェットコースター",
+   "keywords": "ジェットコースター",
+   "name": "ジェットコースター"
+  },
+  {
+   "text": "🎠",
+   "category": "乗り物・場所",
+   "reading": "メリーゴーラウンド",
+   "keywords": "メリーゴーラウンド",
+   "name": "メリーゴーラウンド"
+  },
+  {
+   "text": "⛲",
+   "category": "乗り物・場所",
+   "reading": "ふんすい",
+   "keywords": "噴水",
+   "name": "噴水"
+  },
+  {
+   "text": "⛺",
+   "category": "乗り物・場所",
+   "reading": "テント",
+   "keywords": "テント",
+   "name": "テント"
+  },
+  {
+   "text": "⌚",
+   "category": "物・道具",
+   "reading": "とけい",
+   "keywords": "腕時計",
+   "name": "腕時計"
+  },
+  {
+   "text": "📱",
+   "category": "物・道具",
+   "reading": "スマホ",
+   "keywords": "スマートフォン",
+   "name": "スマートフォン"
+  },
+  {
+   "text": "💻",
+   "category": "物・道具",
+   "reading": "パソコン",
+   "keywords": "ノートパソコン",
+   "name": "ノートパソコン"
+  },
+  {
+   "text": "⌨️",
+   "category": "物・道具",
+   "reading": "キーボード",
+   "keywords": "キーボード",
+   "name": "キーボード"
+  },
+  {
+   "text": "🖥️",
+   "category": "物・道具",
+   "reading": "パソコン",
+   "keywords": "デスクトップ",
+   "name": "デスクトップ"
+  },
+  {
+   "text": "🖨️",
+   "category": "物・道具",
+   "reading": "プリンター",
+   "keywords": "プリンター",
+   "name": "プリンター"
+  },
+  {
+   "text": "🖱️",
+   "category": "物・道具",
+   "reading": "マウス",
+   "keywords": "マウス",
+   "name": "マウス"
+  },
+  {
+   "text": "💾",
+   "category": "物・道具",
+   "reading": "フロッピー",
+   "keywords": "フロッピー",
+   "name": "フロッピー"
+  },
+  {
+   "text": "💿",
+   "category": "物・道具",
+   "reading": "ディスク",
+   "keywords": "CD",
+   "name": "CD"
+  },
+  {
+   "text": "📀",
+   "category": "物・道具",
+   "reading": "ディスク",
+   "keywords": "DVD",
+   "name": "DVD"
+  },
+  {
+   "text": "📷",
+   "category": "物・道具",
+   "reading": "カメラ",
+   "keywords": "カメラ",
+   "name": "カメラ"
+  },
+  {
+   "text": "📸",
+   "category": "物・道具",
+   "reading": "カメラ",
+   "keywords": "カメラ",
+   "name": "カメラ"
+  },
+  {
+   "text": "📹",
+   "category": "物・道具",
+   "reading": "ビデオ",
+   "keywords": "ビデオカメラ",
+   "name": "ビデオカメラ"
+  },
+  {
+   "text": "🎥",
+   "category": "物・道具",
+   "reading": "えいが",
+   "keywords": "映画カメラ",
+   "name": "映画カメラ"
+  },
+  {
+   "text": "📺",
+   "category": "物・道具",
+   "reading": "テレビ",
+   "keywords": "テレビ",
+   "name": "テレビ"
+  },
+  {
+   "text": "📻",
+   "category": "物・道具",
+   "reading": "ラジオ",
+   "keywords": "ラジオ",
+   "name": "ラジオ"
+  },
+  {
+   "text": "🎙️",
+   "category": "物・道具",
+   "reading": "マイク",
+   "keywords": "マイク",
+   "name": "マイク"
+  },
+  {
+   "text": "🎧",
+   "category": "物・道具",
+   "reading": "ヘッドホン",
+   "keywords": "ヘッドホン",
+   "name": "ヘッドホン"
+  },
+  {
+   "text": "🔋",
+   "category": "物・道具",
+   "reading": "でんち",
+   "keywords": "電池",
+   "name": "電池"
+  },
+  {
+   "text": "🔌",
+   "category": "物・道具",
+   "reading": "プラグ",
+   "keywords": "プラグ",
+   "name": "プラグ"
+  },
+  {
+   "text": "💡",
+   "category": "物・道具",
+   "reading": "でんきゅう",
+   "keywords": "電球",
+   "name": "電球"
+  },
+  {
+   "text": "🔦",
+   "category": "物・道具",
+   "reading": "かいちゅうでんとう",
+   "keywords": "懐中電灯",
+   "name": "懐中電灯"
+  },
+  {
+   "text": "🕯️",
+   "category": "物・道具",
+   "reading": "ろうそく",
+   "keywords": "ろうそく",
+   "name": "ろうそく"
+  },
+  {
+   "text": "📚",
+   "category": "物・道具",
+   "reading": "ほん",
+   "keywords": "本",
+   "name": "本"
+  },
+  {
+   "text": "📖",
+   "category": "物・道具",
+   "reading": "ほん",
+   "keywords": "開いた本",
+   "name": "開いた本"
+  },
+  {
+   "text": "📝",
+   "category": "物・道具",
+   "reading": "メモ",
+   "keywords": "メモ",
+   "name": "メモ"
+  },
+  {
+   "text": "✏️",
+   "category": "物・道具",
+   "reading": "えんぴつ",
+   "keywords": "鉛筆",
+   "name": "鉛筆"
+  },
+  {
+   "text": "🖊️",
+   "category": "物・道具",
+   "reading": "ペン",
+   "keywords": "ペン",
+   "name": "ペン"
+  },
+  {
+   "text": "🖌️",
+   "category": "物・道具",
+   "reading": "ふで",
+   "keywords": "筆",
+   "name": "筆"
+  },
+  {
+   "text": "✂️",
+   "category": "物・道具",
+   "reading": "はさみ",
+   "keywords": "はさみ",
+   "name": "はさみ"
+  },
+  {
+   "text": "📌",
+   "category": "物・道具",
+   "reading": "ピン",
+   "keywords": "ピン",
+   "name": "ピン"
+  },
+  {
+   "text": "📎",
+   "category": "物・道具",
+   "reading": "クリップ",
+   "keywords": "クリップ",
+   "name": "クリップ"
+  },
+  {
+   "text": "🔒",
+   "category": "物・道具",
+   "reading": "かぎ",
+   "keywords": "鍵",
+   "name": "鍵"
+  },
+  {
+   "text": "🔓",
+   "category": "物・道具",
+   "reading": "かぎ",
+   "keywords": "開いた鍵",
+   "name": "開いた鍵"
+  },
+  {
+   "text": "🔑",
+   "category": "物・道具",
+   "reading": "かぎ",
+   "keywords": "鍵",
+   "name": "鍵"
+  },
+  {
+   "text": "🗝️",
+   "category": "物・道具",
+   "reading": "かぎ",
+   "keywords": "古い鍵",
+   "name": "古い鍵"
+  },
+  {
+   "text": "🔨",
+   "category": "物・道具",
+   "reading": "ハンマー",
+   "keywords": "ハンマー",
+   "name": "ハンマー"
+  },
+  {
+   "text": "🔧",
+   "category": "物・道具",
+   "reading": "レンチ",
+   "keywords": "レンチ",
+   "name": "レンチ"
+  },
+  {
+   "text": "⚙️",
+   "category": "物・道具",
+   "reading": "はぐるま",
+   "keywords": "歯車",
+   "name": "歯車"
+  },
+  {
+   "text": "🧰",
+   "category": "物・道具",
+   "reading": "どうぐばこ",
+   "keywords": "工具箱",
+   "name": "工具箱"
+  },
+  {
+   "text": "💰",
+   "category": "物・道具",
+   "reading": "おかね",
+   "keywords": "お金袋",
+   "name": "お金袋"
+  },
+  {
+   "text": "💴",
+   "category": "物・道具",
+   "reading": "おかね",
+   "keywords": "円札",
+   "name": "円札"
+  },
+  {
+   "text": "💵",
+   "category": "物・道具",
+   "reading": "おかね",
+   "keywords": "ドル札",
+   "name": "ドル札"
+  },
+  {
+   "text": "💳",
+   "category": "物・道具",
+   "reading": "カード",
+   "keywords": "クレジットカード",
+   "name": "クレジットカード"
+  },
+  {
+   "text": "💎",
+   "category": "物・道具",
+   "reading": "ほうせき",
+   "keywords": "宝石",
+   "name": "宝石"
+  },
+  {
+   "text": "🎁",
+   "category": "物・道具",
+   "reading": "プレゼント",
+   "keywords": "プレゼント",
+   "name": "プレゼント"
+  },
+  {
+   "text": "🎈",
+   "category": "物・道具",
+   "reading": "ふうせん",
+   "keywords": "風船",
+   "name": "風船"
+  },
+  {
+   "text": "🎉",
+   "category": "物・道具",
+   "reading": "パーティー",
+   "keywords": "クラッカー",
+   "name": "クラッカー"
+  },
+  {
+   "text": "🎊",
+   "category": "物・道具",
+   "reading": "パーティー",
+   "keywords": "くす玉",
+   "name": "くす玉"
+  },
+  {
+   "text": "🧸",
+   "category": "物・道具",
+   "reading": "ぬいぐるみ",
+   "keywords": "テディベア",
+   "name": "テディベア"
+  },
+  {
+   "text": "🪆",
+   "category": "物・道具",
+   "reading": "マトリョーシカ",
+   "keywords": "マトリョーシカ",
+   "name": "マトリョーシカ"
+  },
+  {
+   "text": "🖼️",
+   "category": "物・道具",
+   "reading": "え",
+   "keywords": "額縁",
+   "name": "額縁"
+  },
+  {
+   "text": "🎨",
+   "category": "物・道具",
+   "reading": "えのぐ",
+   "keywords": "パレット",
+   "name": "パレット"
+  },
+  {
+   "text": "🧵",
+   "category": "物・道具",
+   "reading": "いと",
+   "keywords": "糸",
+   "name": "糸"
+  },
+  {
+   "text": "🪡",
+   "category": "物・道具",
+   "reading": "はり",
+   "keywords": "針",
+   "name": "針"
+  },
+  {
+   "text": "🧶",
+   "category": "物・道具",
+   "reading": "けいと",
+   "keywords": "毛糸",
+   "name": "毛糸"
+  },
+  {
+   "text": "👓",
+   "category": "物・道具",
+   "reading": "めがね",
+   "keywords": "眼鏡",
+   "name": "眼鏡"
+  },
+  {
+   "text": "🕶️",
+   "category": "物・道具",
+   "reading": "サングラス",
+   "keywords": "サングラス",
+   "name": "サングラス"
+  },
+  {
+   "text": "👑",
+   "category": "物・道具",
+   "reading": "おうかん",
+   "keywords": "王冠",
+   "name": "王冠"
+  },
+  {
+   "text": "🎩",
+   "category": "物・道具",
+   "reading": "ぼうし",
+   "keywords": "シルクハット",
+   "name": "シルクハット"
+  },
+  {
+   "text": "👒",
+   "category": "物・道具",
+   "reading": "ぼうし",
+   "keywords": "帽子",
+   "name": "帽子"
+  },
+  {
+   "text": "🧢",
+   "category": "物・道具",
+   "reading": "ぼうし",
+   "keywords": "キャップ",
+   "name": "キャップ"
+  },
+  {
+   "text": "👕",
+   "category": "物・道具",
+   "reading": "ふく",
+   "keywords": "Tシャツ",
+   "name": "Tシャツ"
+  },
+  {
+   "text": "👗",
+   "category": "物・道具",
+   "reading": "ドレス",
+   "keywords": "ドレス",
+   "name": "ドレス"
+  },
+  {
+   "text": "👠",
+   "category": "物・道具",
+   "reading": "くつ",
+   "keywords": "ハイヒール",
+   "name": "ハイヒール"
+  },
+  {
+   "text": "👟",
+   "category": "物・道具",
+   "reading": "くつ",
+   "keywords": "スニーカー",
+   "name": "スニーカー"
+  },
+  {
+   "text": "🎒",
+   "category": "物・道具",
+   "reading": "リュック",
+   "keywords": "リュック",
+   "name": "リュック"
+  },
+  {
+   "text": "👜",
+   "category": "物・道具",
+   "reading": "かばん",
+   "keywords": "ハンドバッグ",
+   "name": "ハンドバッグ"
+  },
+  {
+   "text": "💼",
+   "category": "物・道具",
+   "reading": "かばん",
+   "keywords": "ブリーフケース",
+   "name": "ブリーフケース"
+  },
+  {
+   "text": "☂️",
+   "category": "物・道具",
+   "reading": "かさ",
+   "keywords": "傘",
+   "name": "傘"
+  },
+  {
+   "text": "🌂",
+   "category": "物・道具",
+   "reading": "かさ",
+   "keywords": "閉じた傘",
+   "name": "閉じた傘"
+  },
+  {
+   "text": "❤️",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "赤ハート",
+   "name": "赤ハート"
+  },
+  {
+   "text": "🧡",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "橙ハート",
+   "name": "橙ハート"
+  },
+  {
+   "text": "💛",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "黄ハート",
+   "name": "黄ハート"
+  },
+  {
+   "text": "💚",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "緑ハート",
+   "name": "緑ハート"
+  },
+  {
+   "text": "💙",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "青ハート",
+   "name": "青ハート"
+  },
+  {
+   "text": "💜",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "紫ハート",
+   "name": "紫ハート"
+  },
+  {
+   "text": "🖤",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "黒ハート",
+   "name": "黒ハート"
+  },
+  {
+   "text": "🤍",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "白ハート",
+   "name": "白ハート"
+  },
+  {
+   "text": "🤎",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "茶ハート",
+   "name": "茶ハート"
+  },
+  {
+   "text": "💔",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "割れたハート",
+   "name": "割れたハート"
+  },
+  {
+   "text": "💕",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "二つのハート",
+   "name": "二つのハート"
+  },
+  {
+   "text": "💞",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "回るハート",
+   "name": "回るハート"
+  },
+  {
+   "text": "💓",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "鼓動ハート",
+   "name": "鼓動ハート"
+  },
+  {
+   "text": "💗",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "大きくなるハート",
+   "name": "大きくなるハート"
+  },
+  {
+   "text": "💖",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "輝くハート",
+   "name": "輝くハート"
+  },
+  {
+   "text": "💘",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "矢のハート",
+   "name": "矢のハート"
+  },
+  {
+   "text": "💝",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "リボンハート",
+   "name": "リボンハート"
+  },
+  {
+   "text": "💟",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "ハート装飾",
+   "name": "ハート装飾"
+  },
+  {
+   "text": "♥️",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "ハート",
+   "name": "ハート"
+  },
+  {
+   "text": "🫶",
+   "category": "記号・ハート",
+   "reading": "ハート",
+   "keywords": "手ハート",
+   "name": "手ハート"
+  },
+  {
+   "text": "💯",
+   "category": "記号・ハート",
+   "reading": "ひゃくてん",
+   "keywords": "100点",
+   "name": "100点"
+  },
+  {
+   "text": "💢",
+   "category": "記号・ハート",
+   "reading": "いかり",
+   "keywords": "怒りマーク",
+   "name": "怒りマーク"
+  },
+  {
+   "text": "💥",
+   "category": "記号・ハート",
+   "reading": "ばくはつ",
+   "keywords": "爆発",
+   "name": "爆発"
+  },
+  {
+   "text": "💦",
+   "category": "記号・ハート",
+   "reading": "あせ",
+   "keywords": "汗",
+   "name": "汗"
+  },
+  {
+   "text": "💨",
+   "category": "記号・ハート",
+   "reading": "かぜ",
+   "keywords": "風",
+   "name": "風"
+  },
+  {
+   "text": "🕳️",
+   "category": "記号・ハート",
+   "reading": "あな",
+   "keywords": "穴",
+   "name": "穴"
+  },
+  {
+   "text": "💬",
+   "category": "記号・ハート",
+   "reading": "ふきだし",
+   "keywords": "吹き出し",
+   "name": "吹き出し"
+  },
+  {
+   "text": "💭",
+   "category": "記号・ハート",
+   "reading": "かんがえ",
+   "keywords": "思考",
+   "name": "思考"
+  },
+  {
+   "text": "🗯️",
+   "category": "記号・ハート",
+   "reading": "いかり",
+   "keywords": "怒り吹き出し",
+   "name": "怒り吹き出し"
+  },
+  {
+   "text": "♨️",
+   "category": "記号・ハート",
+   "reading": "おんせん",
+   "keywords": "温泉",
+   "name": "温泉"
+  },
+  {
+   "text": "♻️",
+   "category": "記号・ハート",
+   "reading": "リサイクル",
+   "keywords": "リサイクル",
+   "name": "リサイクル"
+  },
+  {
+   "text": "✅",
+   "category": "記号・ハート",
+   "reading": "チェック",
+   "keywords": "チェック",
+   "name": "チェック"
+  },
+  {
+   "text": "☑️",
+   "category": "記号・ハート",
+   "reading": "チェック",
+   "keywords": "チェックボックス",
+   "name": "チェックボックス"
+  },
+  {
+   "text": "✔️",
+   "category": "記号・ハート",
+   "reading": "チェック",
+   "keywords": "チェック",
+   "name": "チェック"
+  },
+  {
+   "text": "❌",
+   "category": "記号・ハート",
+   "reading": "ばつ",
+   "keywords": "バツ",
+   "name": "バツ"
+  },
+  {
+   "text": "❎",
+   "category": "記号・ハート",
+   "reading": "ばつ",
+   "keywords": "バツボタン",
+   "name": "バツボタン"
+  },
+  {
+   "text": "➕",
+   "category": "記号・ハート",
+   "reading": "プラス",
+   "keywords": "プラス",
+   "name": "プラス"
+  },
+  {
+   "text": "➖",
+   "category": "記号・ハート",
+   "reading": "マイナス",
+   "keywords": "マイナス",
+   "name": "マイナス"
+  },
+  {
+   "text": "➗",
+   "category": "記号・ハート",
+   "reading": "わりざん",
+   "keywords": "割り算",
+   "name": "割り算"
+  },
+  {
+   "text": "✖️",
+   "category": "記号・ハート",
+   "reading": "かける",
+   "keywords": "掛ける",
+   "name": "掛ける"
+  },
+  {
+   "text": "♾️",
+   "category": "記号・ハート",
+   "reading": "むげん",
+   "keywords": "無限",
+   "name": "無限"
+  },
+  {
+   "text": "‼️",
+   "category": "記号・ハート",
+   "reading": "びっくり",
+   "keywords": "二重感嘆符",
+   "name": "二重感嘆符"
+  },
+  {
+   "text": "⁉️",
+   "category": "記号・ハート",
+   "reading": "はてな",
+   "keywords": "感嘆疑問符",
+   "name": "感嘆疑問符"
+  },
+  {
+   "text": "❓",
+   "category": "記号・ハート",
+   "reading": "はてな",
+   "keywords": "疑問符",
+   "name": "疑問符"
+  },
+  {
+   "text": "❔",
+   "category": "記号・ハート",
+   "reading": "はてな",
+   "keywords": "白疑問符",
+   "name": "白疑問符"
+  },
+  {
+   "text": "❗",
+   "category": "記号・ハート",
+   "reading": "びっくり",
+   "keywords": "感嘆符",
+   "name": "感嘆符"
+  },
+  {
+   "text": "❕",
+   "category": "記号・ハート",
+   "reading": "びっくり",
+   "keywords": "白感嘆符",
+   "name": "白感嘆符"
+  },
+  {
+   "text": "〰️",
+   "category": "記号・ハート",
+   "reading": "なみせん",
+   "keywords": "波線",
+   "name": "波線"
+  },
+  {
+   "text": "➡️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "右矢印",
+   "name": "右矢印"
+  },
+  {
+   "text": "⬅️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "左矢印",
+   "name": "左矢印"
+  },
+  {
+   "text": "⬆️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "上矢印",
+   "name": "上矢印"
+  },
+  {
+   "text": "⬇️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "下矢印",
+   "name": "下矢印"
+  },
+  {
+   "text": "↗️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "右上矢印",
+   "name": "右上矢印"
+  },
+  {
+   "text": "↘️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "右下矢印",
+   "name": "右下矢印"
+  },
+  {
+   "text": "↙️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "左下矢印",
+   "name": "左下矢印"
+  },
+  {
+   "text": "↖️",
+   "category": "記号・ハート",
+   "reading": "やじるし",
+   "keywords": "左上矢印",
+   "name": "左上矢印"
+  },
+  {
+   "text": "🔴",
+   "category": "記号・ハート",
+   "reading": "あかまる",
+   "keywords": "赤丸",
+   "name": "赤丸"
+  },
+  {
+   "text": "🟠",
+   "category": "記号・ハート",
+   "reading": "まる",
+   "keywords": "橙丸",
+   "name": "橙丸"
+  },
+  {
+   "text": "🟡",
+   "category": "記号・ハート",
+   "reading": "きいろまる",
+   "keywords": "黄丸",
+   "name": "黄丸"
+  },
+  {
+   "text": "🟢",
+   "category": "記号・ハート",
+   "reading": "みどりまる",
+   "keywords": "緑丸",
+   "name": "緑丸"
+  },
+  {
+   "text": "🔵",
+   "category": "記号・ハート",
+   "reading": "あおまる",
+   "keywords": "青丸",
+   "name": "青丸"
+  },
+  {
+   "text": "🟣",
+   "category": "記号・ハート",
+   "reading": "むらさきまる",
+   "keywords": "紫丸",
+   "name": "紫丸"
+  },
+  {
+   "text": "⚫",
+   "category": "記号・ハート",
+   "reading": "くろまる",
+   "keywords": "黒丸",
+   "name": "黒丸"
+  },
+  {
+   "text": "⚪",
+   "category": "記号・ハート",
+   "reading": "しろまる",
+   "keywords": "白丸",
+   "name": "白丸"
+  },
+  {
+   "text": "🟤",
+   "category": "記号・ハート",
+   "reading": "ちゃまる",
+   "keywords": "茶丸",
+   "name": "茶丸"
+  },
+  {
+   "text": "🔺",
+   "category": "記号・ハート",
+   "reading": "さんかく",
+   "keywords": "赤三角",
+   "name": "赤三角"
+  },
+  {
+   "text": "🔻",
+   "category": "記号・ハート",
+   "reading": "さんかく",
+   "keywords": "逆三角",
+   "name": "逆三角"
+  },
+  {
+   "text": "🔶",
+   "category": "記号・ハート",
+   "reading": "ひしがた",
+   "keywords": "橙菱形",
+   "name": "橙菱形"
+  },
+  {
+   "text": "🔷",
+   "category": "記号・ハート",
+   "reading": "ひしがた",
+   "keywords": "青菱形",
+   "name": "青菱形"
+  },
+  {
+   "text": "⬛",
+   "category": "記号・ハート",
+   "reading": "しかく",
+   "keywords": "黒四角",
+   "name": "黒四角"
+  },
+  {
+   "text": "⬜",
+   "category": "記号・ハート",
+   "reading": "しかく",
+   "keywords": "白四角",
+   "name": "白四角"
+  },
+  {
+   "text": "⭐",
+   "category": "記号・ハート",
+   "reading": "ほし",
+   "keywords": "星",
+   "name": "星"
+  },
+  {
+   "text": "🌟",
+   "category": "記号・ハート",
+   "reading": "ほし",
+   "keywords": "輝く星",
+   "name": "輝く星"
+  },
+  {
+   "text": "✨",
+   "category": "記号・ハート",
+   "reading": "きらきら",
+   "keywords": "きらきら",
+   "name": "きらきら"
+  },
+  {
+   "text": "⚡",
+   "category": "記号・ハート",
+   "reading": "かみなり",
+   "keywords": "稲妻",
+   "name": "稲妻"
+  },
+  {
+   "text": "☄️",
+   "category": "記号・ハート",
+   "reading": "すいせい",
+   "keywords": "彗星",
+   "name": "彗星"
+  },
+  {
+   "text": "☀️",
+   "category": "記号・ハート",
+   "reading": "たいよう",
+   "keywords": "太陽",
+   "name": "太陽"
+  },
+  {
+   "text": "🌙",
+   "category": "記号・ハート",
+   "reading": "つき",
+   "keywords": "月",
+   "name": "月"
+  },
+  {
+   "text": "⚽",
+   "category": "スポーツ・遊び",
+   "reading": "サッカー",
+   "keywords": "サッカーボール",
+   "name": "サッカーボール"
+  },
+  {
+   "text": "🏀",
+   "category": "スポーツ・遊び",
+   "reading": "バスケ",
+   "keywords": "バスケットボール",
+   "name": "バスケットボール"
+  },
+  {
+   "text": "🏈",
+   "category": "スポーツ・遊び",
+   "reading": "アメフト",
+   "keywords": "アメリカンフットボール",
+   "name": "アメリカンフットボール"
+  },
+  {
+   "text": "⚾",
+   "category": "スポーツ・遊び",
+   "reading": "やきゅう",
+   "keywords": "野球",
+   "name": "野球"
+  },
+  {
+   "text": "🥎",
+   "category": "スポーツ・遊び",
+   "reading": "ソフトボール",
+   "keywords": "ソフトボール",
+   "name": "ソフトボール"
+  },
+  {
+   "text": "🎾",
+   "category": "スポーツ・遊び",
+   "reading": "テニス",
+   "keywords": "テニス",
+   "name": "テニス"
+  },
+  {
+   "text": "🏐",
+   "category": "スポーツ・遊び",
+   "reading": "バレー",
+   "keywords": "バレーボール",
+   "name": "バレーボール"
+  },
+  {
+   "text": "🏉",
+   "category": "スポーツ・遊び",
+   "reading": "ラグビー",
+   "keywords": "ラグビー",
+   "name": "ラグビー"
+  },
+  {
+   "text": "🥏",
+   "category": "スポーツ・遊び",
+   "reading": "フリスビー",
+   "keywords": "フリスビー",
+   "name": "フリスビー"
+  },
+  {
+   "text": "🎱",
+   "category": "スポーツ・遊び",
+   "reading": "ビリヤード",
+   "keywords": "ビリヤード",
+   "name": "ビリヤード"
+  },
+  {
+   "text": "🏓",
+   "category": "スポーツ・遊び",
+   "reading": "たっきゅう",
+   "keywords": "卓球",
+   "name": "卓球"
+  },
+  {
+   "text": "🏸",
+   "category": "スポーツ・遊び",
+   "reading": "バドミントン",
+   "keywords": "バドミントン",
+   "name": "バドミントン"
+  },
+  {
+   "text": "🥅",
+   "category": "スポーツ・遊び",
+   "reading": "ゴール",
+   "keywords": "ゴール",
+   "name": "ゴール"
+  },
+  {
+   "text": "🏒",
+   "category": "スポーツ・遊び",
+   "reading": "アイスホッケー",
+   "keywords": "アイスホッケー",
+   "name": "アイスホッケー"
+  },
+  {
+   "text": "🏑",
+   "category": "スポーツ・遊び",
+   "reading": "ホッケー",
+   "keywords": "ホッケー",
+   "name": "ホッケー"
+  },
+  {
+   "text": "🥍",
+   "category": "スポーツ・遊び",
+   "reading": "ラクロス",
+   "keywords": "ラクロス",
+   "name": "ラクロス"
+  },
+  {
+   "text": "🏏",
+   "category": "スポーツ・遊び",
+   "reading": "クリケット",
+   "keywords": "クリケット",
+   "name": "クリケット"
+  },
+  {
+   "text": "⛳",
+   "category": "スポーツ・遊び",
+   "reading": "ゴルフ",
+   "keywords": "ゴルフ",
+   "name": "ゴルフ"
+  },
+  {
+   "text": "🏹",
+   "category": "スポーツ・遊び",
+   "reading": "ゆみ",
+   "keywords": "弓矢",
+   "name": "弓矢"
+  },
+  {
+   "text": "🎣",
+   "category": "スポーツ・遊び",
+   "reading": "つり",
+   "keywords": "釣り",
+   "name": "釣り"
+  },
+  {
+   "text": "🤿",
+   "category": "スポーツ・遊び",
+   "reading": "ダイビング",
+   "keywords": "ダイビング",
+   "name": "ダイビング"
+  },
+  {
+   "text": "🥊",
+   "category": "スポーツ・遊び",
+   "reading": "ボクシング",
+   "keywords": "ボクシング",
+   "name": "ボクシング"
+  },
+  {
+   "text": "🥋",
+   "category": "スポーツ・遊び",
+   "reading": "ぶどう",
+   "keywords": "武道着",
+   "name": "武道着"
+  },
+  {
+   "text": "🎽",
+   "category": "スポーツ・遊び",
+   "reading": "スポーツ",
+   "keywords": "ランニングシャツ",
+   "name": "ランニングシャツ"
+  },
+  {
+   "text": "🛹",
+   "category": "スポーツ・遊び",
+   "reading": "スケボー",
+   "keywords": "スケートボード",
+   "name": "スケートボード"
+  },
+  {
+   "text": "🛼",
+   "category": "スポーツ・遊び",
+   "reading": "ローラースケート",
+   "keywords": "ローラースケート",
+   "name": "ローラースケート"
+  },
+  {
+   "text": "🛷",
+   "category": "スポーツ・遊び",
+   "reading": "そり",
+   "keywords": "そり",
+   "name": "そり"
+  },
+  {
+   "text": "⛸️",
+   "category": "スポーツ・遊び",
+   "reading": "スケート",
+   "keywords": "スケート",
+   "name": "スケート"
+  },
+  {
+   "text": "🥌",
+   "category": "スポーツ・遊び",
+   "reading": "カーリング",
+   "keywords": "カーリング",
+   "name": "カーリング"
+  },
+  {
+   "text": "🎿",
+   "category": "スポーツ・遊び",
+   "reading": "スキー",
+   "keywords": "スキー",
+   "name": "スキー"
+  },
+  {
+   "text": "⛷️",
+   "category": "スポーツ・遊び",
+   "reading": "スキー",
+   "keywords": "スキーヤー",
+   "name": "スキーヤー"
+  },
+  {
+   "text": "🏂",
+   "category": "スポーツ・遊び",
+   "reading": "スノーボード",
+   "keywords": "スノーボード",
+   "name": "スノーボード"
+  },
+  {
+   "text": "🏋️",
+   "category": "スポーツ・遊び",
+   "reading": "きんにく",
+   "keywords": "重量挙げ",
+   "name": "重量挙げ"
+  },
+  {
+   "text": "🤸",
+   "category": "スポーツ・遊び",
+   "reading": "たいそう",
+   "keywords": "体操",
+   "name": "体操"
+  },
+  {
+   "text": "🤾",
+   "category": "スポーツ・遊び",
+   "reading": "ハンドボール",
+   "keywords": "ハンドボール",
+   "name": "ハンドボール"
+  },
+  {
+   "text": "🏌️",
+   "category": "スポーツ・遊び",
+   "reading": "ゴルフ",
+   "keywords": "ゴルファー",
+   "name": "ゴルファー"
+  },
+  {
+   "text": "🏇",
+   "category": "スポーツ・遊び",
+   "reading": "けいば",
+   "keywords": "競馬",
+   "name": "競馬"
+  },
+  {
+   "text": "🧘",
+   "category": "スポーツ・遊び",
+   "reading": "ヨガ",
+   "keywords": "ヨガ",
+   "name": "ヨガ"
+  },
+  {
+   "text": "🏄",
+   "category": "スポーツ・遊び",
+   "reading": "サーフィン",
+   "keywords": "サーフィン",
+   "name": "サーフィン"
+  },
+  {
+   "text": "🏊",
+   "category": "スポーツ・遊び",
+   "reading": "すいえい",
+   "keywords": "水泳",
+   "name": "水泳"
+  },
+  {
+   "text": "🚴",
+   "category": "スポーツ・遊び",
+   "reading": "じてんしゃ",
+   "keywords": "サイクリング",
+   "name": "サイクリング"
+  },
+  {
+   "text": "🏆",
+   "category": "スポーツ・遊び",
+   "reading": "トロフィー",
+   "keywords": "トロフィー",
+   "name": "トロフィー"
+  },
+  {
+   "text": "🥇",
+   "category": "スポーツ・遊び",
+   "reading": "きんメダル",
+   "keywords": "金メダル",
+   "name": "金メダル"
+  },
+  {
+   "text": "🥈",
+   "category": "スポーツ・遊び",
+   "reading": "ぎんメダル",
+   "keywords": "銀メダル",
+   "name": "銀メダル"
+  },
+  {
+   "text": "🥉",
+   "category": "スポーツ・遊び",
+   "reading": "どうメダル",
+   "keywords": "銅メダル",
+   "name": "銅メダル"
+  },
+  {
+   "text": "🏅",
+   "category": "スポーツ・遊び",
+   "reading": "メダル",
+   "keywords": "メダル",
+   "name": "メダル"
+  },
+  {
+   "text": "🎖️",
+   "category": "スポーツ・遊び",
+   "reading": "くんしょう",
+   "keywords": "勲章",
+   "name": "勲章"
+  },
+  {
+   "text": "🎯",
+   "category": "スポーツ・遊び",
+   "reading": "まと",
+   "keywords": "的",
+   "name": "的"
+  },
+  {
+   "text": "🎮",
+   "category": "スポーツ・遊び",
+   "reading": "ゲーム",
+   "keywords": "コントローラー",
+   "name": "コントローラー"
+  },
+  {
+   "text": "🕹️",
+   "category": "スポーツ・遊び",
+   "reading": "ゲーム",
+   "keywords": "ジョイスティック",
+   "name": "ジョイスティック"
+  },
+  {
+   "text": "🎲",
+   "category": "スポーツ・遊び",
+   "reading": "さいころ",
+   "keywords": "サイコロ",
+   "name": "サイコロ"
+  },
+  {
+   "text": "🧩",
+   "category": "スポーツ・遊び",
+   "reading": "パズル",
+   "keywords": "パズル",
+   "name": "パズル"
+  },
+  {
+   "text": "♟️",
+   "category": "スポーツ・遊び",
+   "reading": "チェス",
+   "keywords": "チェス",
+   "name": "チェス"
+  },
+  {
+   "text": "🃏",
+   "category": "スポーツ・遊び",
+   "reading": "ジョーカー",
+   "keywords": "ジョーカー",
+   "name": "ジョーカー"
+  },
+  {
+   "text": "🀄",
+   "category": "スポーツ・遊び",
+   "reading": "マージャン",
+   "keywords": "麻雀",
+   "name": "麻雀"
+  },
+  {
+   "text": "🎴",
+   "category": "スポーツ・遊び",
+   "reading": "はなふだ",
+   "keywords": "花札",
+   "name": "花札"
+  },
+  {
+   "text": "🎭",
+   "category": "スポーツ・遊び",
+   "reading": "えんげき",
+   "keywords": "演劇",
+   "name": "演劇"
+  },
+  {
+   "text": "🎪",
+   "category": "スポーツ・遊び",
+   "reading": "サーカス",
+   "keywords": "サーカス",
+   "name": "サーカス"
+  },
+  {
+   "text": "🎵",
+   "category": "音楽・芸術",
+   "reading": "おんがく",
+   "keywords": "音符",
+   "name": "音符"
+  },
+  {
+   "text": "🎶",
+   "category": "音楽・芸術",
+   "reading": "おんがく",
+   "keywords": "音符",
+   "name": "音符"
+  },
+  {
+   "text": "🎼",
+   "category": "音楽・芸術",
+   "reading": "がくふ",
+   "keywords": "楽譜",
+   "name": "楽譜"
+  },
+  {
+   "text": "🎤",
+   "category": "音楽・芸術",
+   "reading": "マイク",
+   "keywords": "マイク",
+   "name": "マイク"
+  },
+  {
+   "text": "🎧",
+   "category": "音楽・芸術",
+   "reading": "ヘッドホン",
+   "keywords": "ヘッドホン",
+   "name": "ヘッドホン"
+  },
+  {
+   "text": "🎷",
+   "category": "音楽・芸術",
+   "reading": "サックス",
+   "keywords": "サックス",
+   "name": "サックス"
+  },
+  {
+   "text": "🎺",
+   "category": "音楽・芸術",
+   "reading": "トランペット",
+   "keywords": "トランペット",
+   "name": "トランペット"
+  },
+  {
+   "text": "🎸",
+   "category": "音楽・芸術",
+   "reading": "ギター",
+   "keywords": "ギター",
+   "name": "ギター"
+  },
+  {
+   "text": "🎹",
+   "category": "音楽・芸術",
+   "reading": "ピアノ",
+   "keywords": "ピアノ",
+   "name": "ピアノ"
+  },
+  {
+   "text": "🎻",
+   "category": "音楽・芸術",
+   "reading": "バイオリン",
+   "keywords": "バイオリン",
+   "name": "バイオリン"
+  },
+  {
+   "text": "🥁",
+   "category": "音楽・芸術",
+   "reading": "ドラム",
+   "keywords": "ドラム",
+   "name": "ドラム"
+  },
+  {
+   "text": "🪘",
+   "category": "音楽・芸術",
+   "reading": "たいこ",
+   "keywords": "太鼓",
+   "name": "太鼓"
+  },
+  {
+   "text": "🪕",
+   "category": "音楽・芸術",
+   "reading": "バンジョー",
+   "keywords": "バンジョー",
+   "name": "バンジョー"
+  },
+  {
+   "text": "🎬",
+   "category": "音楽・芸術",
+   "reading": "えいが",
+   "keywords": "カチンコ",
+   "name": "カチンコ"
+  },
+  {
+   "text": "🎥",
+   "category": "音楽・芸術",
+   "reading": "えいが",
+   "keywords": "映画カメラ",
+   "name": "映画カメラ"
+  },
+  {
+   "text": "📽️",
+   "category": "音楽・芸術",
+   "reading": "えいが",
+   "keywords": "映写機",
+   "name": "映写機"
+  },
+  {
+   "text": "🎞️",
+   "category": "音楽・芸術",
+   "reading": "フィルム",
+   "keywords": "フィルム",
+   "name": "フィルム"
+  },
+  {
+   "text": "📺",
+   "category": "音楽・芸術",
+   "reading": "テレビ",
+   "keywords": "テレビ",
+   "name": "テレビ"
+  },
+  {
+   "text": "📻",
+   "category": "音楽・芸術",
+   "reading": "ラジオ",
+   "keywords": "ラジオ",
+   "name": "ラジオ"
+  },
+  {
+   "text": "🎙️",
+   "category": "音楽・芸術",
+   "reading": "マイク",
+   "keywords": "スタジオマイク",
+   "name": "スタジオマイク"
+  },
+  {
+   "text": "🎚️",
+   "category": "音楽・芸術",
+   "reading": "つまみ",
+   "keywords": "レベルスライダー",
+   "name": "レベルスライダー"
+  },
+  {
+   "text": "🎛️",
+   "category": "音楽・芸術",
+   "reading": "つまみ",
+   "keywords": "つまみ",
+   "name": "つまみ"
+  },
+  {
+   "text": "🧭",
+   "category": "音楽・芸術",
+   "reading": "ほうい",
+   "keywords": "コンパス",
+   "name": "コンパス"
+  },
+  {
+   "text": "⏰",
+   "category": "音楽・芸術",
+   "reading": "めざまし",
+   "keywords": "目覚まし時計",
+   "name": "目覚まし時計"
+  },
+  {
+   "text": "⏳",
+   "category": "音楽・芸術",
+   "reading": "すなどけい",
+   "keywords": "砂時計",
+   "name": "砂時計"
+  },
+  {
+   "text": "⌛",
+   "category": "音楽・芸術",
+   "reading": "すなどけい",
+   "keywords": "砂時計",
+   "name": "砂時計"
+  },
+  {
+   "text": "📡",
+   "category": "音楽・芸術",
+   "reading": "アンテナ",
+   "keywords": "アンテナ",
+   "name": "アンテナ"
+  },
+  {
+   "text": "🔭",
+   "category": "音楽・芸術",
+   "reading": "ぼうえんきょう",
+   "keywords": "望遠鏡",
+   "name": "望遠鏡"
+  },
+  {
+   "text": "🔬",
+   "category": "音楽・芸術",
+   "reading": "けんびきょう",
+   "keywords": "顕微鏡",
+   "name": "顕微鏡"
+  },
+  {
+   "text": "🧪",
+   "category": "音楽・芸術",
+   "reading": "しけんかん",
+   "keywords": "試験管",
+   "name": "試験管"
+  },
+  {
+   "text": "🧫",
+   "category": "音楽・芸術",
+   "reading": "シャーレ",
+   "keywords": "シャーレ",
+   "name": "シャーレ"
+  },
+  {
+   "text": "🧬",
+   "category": "音楽・芸術",
+   "reading": "DNA",
+   "keywords": "DNA",
+   "name": "DNA"
+  },
+  {
+   "text": "🦠",
+   "category": "音楽・芸術",
+   "reading": "ウイルス",
+   "keywords": "ウイルス",
+   "name": "ウイルス"
+  },
+  {
+   "text": "💉",
+   "category": "音楽・芸術",
+   "reading": "ちゅうしゃ",
+   "keywords": "注射",
+   "name": "注射"
+  },
+  {
+   "text": "💊",
+   "category": "音楽・芸術",
+   "reading": "くすり",
+   "keywords": "薬",
+   "name": "薬"
+  },
+  {
+   "text": "🩹",
+   "category": "音楽・芸術",
+   "reading": "ばんそうこう",
+   "keywords": "絆創膏",
+   "name": "絆創膏"
+  },
+  {
+   "text": "🩺",
+   "category": "音楽・芸術",
+   "reading": "ちょうしんき",
+   "keywords": "聴診器",
+   "name": "聴診器"
+  },
+  {
+   "text": "🚪",
+   "category": "音楽・芸術",
+   "reading": "ドア",
+   "keywords": "ドア",
+   "name": "ドア"
+  },
+  {
+   "text": "🛏️",
+   "category": "音楽・芸術",
+   "reading": "ベッド",
+   "keywords": "ベッド",
+   "name": "ベッド"
+  },
+  {
+   "text": "🛋️",
+   "category": "音楽・芸術",
+   "reading": "ソファ",
+   "keywords": "ソファ",
+   "name": "ソファ"
+  },
+  {
+   "text": "🚽",
+   "category": "音楽・芸術",
+   "reading": "トイレ",
+   "keywords": "トイレ",
+   "name": "トイレ"
+  },
+  {
+   "text": "🚿",
+   "category": "音楽・芸術",
+   "reading": "シャワー",
+   "keywords": "シャワー",
+   "name": "シャワー"
+  },
+  {
+   "text": "🛁",
+   "category": "音楽・芸術",
+   "reading": "ふろ",
+   "keywords": "風呂",
+   "name": "風呂"
+  },
+  {
+   "text": "🧼",
+   "category": "音楽・芸術",
+   "reading": "せっけん",
+   "keywords": "石鹸",
+   "name": "石鹸"
+  },
+  {
+   "text": "🧹",
+   "category": "音楽・芸術",
+   "reading": "ほうき",
+   "keywords": "ほうき",
+   "name": "ほうき"
+  },
+  {
+   "text": "🧺",
+   "category": "音楽・芸術",
+   "reading": "かご",
+   "keywords": "かご",
+   "name": "かご"
+  },
+  {
+   "text": "🧻",
+   "category": "音楽・芸術",
+   "reading": "トイレットペーパー",
+   "keywords": "トイレットペーパー",
+   "name": "トイレットペーパー"
+  },
+  {
+   "text": "🪣",
+   "category": "音楽・芸術",
+   "reading": "バケツ",
+   "keywords": "バケツ",
+   "name": "バケツ"
+  },
+  {
+   "text": "🧽",
+   "category": "音楽・芸術",
+   "reading": "スポンジ",
+   "keywords": "スポンジ",
+   "name": "スポンジ"
+  },
+  {
+   "text": "🔥",
+   "category": "音楽・芸術",
+   "reading": "ひ",
+   "keywords": "火",
+   "name": "火"
+  },
+  {
+   "text": "🕯️",
+   "category": "音楽・芸術",
+   "reading": "ろうそく",
+   "keywords": "ろうそく",
+   "name": "ろうそく"
+  }
+ ]
+}
