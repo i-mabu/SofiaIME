@@ -8,6 +8,15 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    # 💡 PySide6-Essentialsは新しいQtのWindows icuuc.dll依存を
+    # 💡 避けるため6.6.3.1へ意図的に固定している
+    # 💡 （requirements.txt参照）。固定を外す判断が出るまで
+    # 💡 更新提案自体を止める
+    ignore:
+      - dependency-name: "pyside6-essentials"
+        versions: [">=6.6.3.2"]
+      - dependency-name: "shiboken6"
+        versions: [">=6.6.3.2"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
