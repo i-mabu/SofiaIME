@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Issue・Pull Requestテンプレートを追加した（全リポジトリCI・設定再確認、2026-12-28）
+
 ### Added
 
 - C++ TSF foundation under `tsf/` (conversion core, candidate

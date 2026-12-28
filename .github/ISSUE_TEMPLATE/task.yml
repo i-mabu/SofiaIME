@@ -1,0 +1,22 @@
+name: Task
+description: Track a small unit of work
+labels: [task]
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: Work
+    validations:
+      required: true
+  - type: textarea
+    id: completion
+    attributes:
+      label: Completion criteria
+    validations:
+      required: true
