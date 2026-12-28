@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- DependabotにPySide6-Essentials / shiboken6のignoreを
+  追加した。新しいQtのWindows icuuc.dll依存を避けるため
+  6.6.3.1へ意図的に固定しており、固定を外す判断が出るまで
+  6.6.3.2以上の更新提案を止める
+
 - Issue・Pull Requestテンプレートを追加した（全リポジトリCI・設定再確認、2026-12-28）
 
 ### Added
