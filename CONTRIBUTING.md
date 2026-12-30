@@ -1,3 +1,5 @@
+[English](CONTRIBUTING.md) | [日本語](CONTRIBUTING.ja.md)
+
 # Contributing
 
 - One issue per small topic. Add memo comments to the issue at

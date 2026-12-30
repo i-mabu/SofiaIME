@@ -9,12 +9,20 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  # 💡 mainへのpushはキャンセルせず、PRの古い実行だけ止める
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   # 📌 変換コアのテスト
   test:
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -25,12 +33,15 @@ jobs:
 
   # 📌 TSF土台のビルドとテスト
   tsf:
+    timeout-minutes: 15
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Configure
         run: cmake -S tsf -B tsf/build -DCMAKE_BUILD_TYPE=Release
       - name: Build

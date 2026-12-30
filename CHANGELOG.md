@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- CIへ同時実行制御（PRのみキャンセル）・タイムアウト・checkout資格情報の非残置を追加し、Dependabotの実行時刻・クールダウン・PR上限を他リポジトリと統一した（PySide6-Essentials / shiboken6の固定ignoreは保持）。`CONTRIBUTING.ja.md` を追加し、`.gitignore` へOS生成物を補った
+
 - DependabotにPySide6-Essentials / shiboken6のignoreを
   追加した。新しいQtのWindows icuuc.dll依存を避けるため
   6.6.3.1へ意図的に固定しており、固定を外す判断が出るまで
