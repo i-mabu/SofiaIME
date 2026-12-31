@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- 英語のみだったCONTRIBUTINGを日本語正本化した（日本語 `CONTRIBUTING.md` を新規作成、英語は `CONTRIBUTING.en.md`）。Issue・Pull Requestテンプレートも日英併記にした。
+
 - ドキュメント構成を最適化: 日本語READMEを正本（`README.md`）とし、英語版を `README.en.md` へ移した（言語切替リンクと参照を更新）。
 
 - DependabotにPySide6-Essentials / shiboken6のignoreを

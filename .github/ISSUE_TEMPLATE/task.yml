@@ -1,22 +1,22 @@
-name: Task
-description: Track a small unit of work
+name: Task / タスク
+description: Track a small unit of work / 小さい作業単位を追跡する
 labels: [task]
 body:
   - type: textarea
     id: purpose
     attributes:
-      label: Purpose
+      label: Purpose / 目的
     validations:
       required: true
   - type: textarea
     id: work
     attributes:
-      label: Work
+      label: Work / 作業
     validations:
       required: true
   - type: textarea
     id: completion
     attributes:
-      label: Completion criteria
+      label: Completion criteria / 完了条件
     validations:
       required: true

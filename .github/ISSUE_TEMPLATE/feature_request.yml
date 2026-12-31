@@ -1,16 +1,16 @@
-name: Feature request
-description: Suggest an improvement
+name: Feature request / 機能要望
+description: Suggest an improvement / 改善を提案する
 labels: [enhancement]
 body:
   - type: textarea
     id: purpose
     attributes:
-      label: Purpose
+      label: Purpose / 目的
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Proposal
+      label: Proposal / 提案
     validations:
       required: true

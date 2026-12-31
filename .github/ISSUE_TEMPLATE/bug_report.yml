@@ -1,20 +1,20 @@
-name: Bug report
-description: Report a problem
+name: Bug report / バグ報告
+description: Report a problem / 問題を報告する
 labels: [bug]
 body:
   - type: textarea
     id: summary
     attributes:
-      label: Summary
+      label: Summary / 概要
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: Steps to reproduce / 再現手順
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: Expected behavior
+      label: Expected behavior / 期待する動作
