@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- 構成最適化: 巨大化した `tools/generate_data.py`（約77KB）から手作業データ表を `tools/data_kaomoji.py` / `tools/data_emoji.py` / `tools/data_dictionary.py` へ分割し、生成スクリプト本体は書き出し処理だけにした。再生成した `data/*.json` 3件は分割前とハッシュ一致。
+
 - 英語のみだったCONTRIBUTINGを日本語正本化した（日本語 `CONTRIBUTING.md` を新規作成、英語は `CONTRIBUTING.en.md`）。Issue・Pull Requestテンプレートも日英併記にした。
 
 - ドキュメント構成を最適化: 日本語READMEを正本（`README.md`）とし、英語版を `README.en.md` へ移した（言語切替リンクと参照を更新）。
