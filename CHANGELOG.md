@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ドキュメント構成を最適化: 日本語READMEを正本（`README.md`）とし、英語版を `README.en.md` へ移した（言語切替リンクと参照を更新）。
+
 - DependabotにPySide6-Essentials / shiboken6のignoreを
   追加した。新しいQtのWindows icuuc.dll依存を避けるため
   6.6.3.1へ意図的に固定しており、固定を外す判断が出るまで
